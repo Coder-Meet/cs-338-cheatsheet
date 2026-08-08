@@ -1,0 +1,421 @@
+\documentclass[8pt,letterpaper,twocolumn]{extarticle}
+\usepackage[margin=0.36in,columnsep=0.26in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,enumitem,xcolor,graphicx,amssymb,fancyhdr}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}\linespread{0.93}
+\definecolor{acc}{HTML}{1A4E8A}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0.4pt}
+\fancyhead[L]{\footnotesize\textbf{CS 330 \textbullet\ Chapter Key Concepts}}
+\fancyhead[R]{\footnotesize\thepage}
+\newcommand{\chsec}[1]{\vspace{2.5pt}\par\noindent
+  \colorbox{acc}{\parbox{\dimexpr\columnwidth-2\fboxsep}%
+  {\color{white}\bfseries\footnotesize #1}}\vspace{2pt}\par}
+\newcommand{\fig}[1]{\par\begin{center}%
+  \includegraphics[width=0.97\columnwidth,height=1.45in,keepaspectratio]{#1}%
+  \end{center}\par}
+\newlist{kc}{itemize}{4}
+\setlist[kc]{leftmargin=1em,labelsep=0.32em,topsep=0.6pt,itemsep=0.35pt,
+  parsep=0pt,partopsep=0pt,label=\textcolor{acc}{\tiny$\blacksquare$}}
+\setlist[kc,2]{leftmargin=0.85em,label=\textcolor{acc}{\tiny$\circ$}}
+\begin{document}
+\twocolumn[\begin{@twocolumnfalse}\begin{center}
+{\large\bfseries CS 330 --- Chapter Key Concepts for the MCQ Exam}\\[1pt]
+{\footnotesize \textbf{T} = true statement to accept \textbullet\ \textbf{F} = false statement to reject
+\textbullet\ \textbf{TRAP} = the wrong option the exam wants you to reject.
+Statements in quotes are lifted from real quiz options.}
+\end{center}\vspace{5pt}\end{@twocolumnfalse}]
+\textbf{How to use:} read top-to-bottom once. \textbf{T} = true statement to accept, \textbf{F} = false statement to reject (these are lifted from real quiz options). \textbf{TRAP} = the wrong answer the exam wants you to reject.\par
+\chsec{Ch 1 \textbf{\textbar} IS in Global Business}
+\fig{figs/ch01a.png}
+\fig{figs/ch01b.png}
+\begin{kc}
+\item \textbf{IT} = all of the computer-based information systems used by organizations \textbf{and their underlying technologies}. (Not "hardware configurations", not "sociotechnical view".)
+\item \textbf{IS} = interrelated components that \textbf{collect/retrieve, process, store, distribute} information to support \textbf{decision making and control}.
+\item \textbf{Business process} = logically related tasks and behaviours developed \textbf{over time} to produce specific business results.
+\item \textbf{Data $\rightarrow$ Information $\rightarrow$ Knowledge.} Data = raw facts of events; Information = data shaped to be meaningful/useful; Knowledge = interpreted for action. \textbf{T:} data can become information or knowledge with the proper IS.
+\item \textbf{MIS} = integration of \textbf{technology + people + organizational processes}. Goal: improve the \textbf{performance of people} in organizations through IT. CS builds tools \,\textperiodcentered\, IT = the tools \,\textperiodcentered\, MIS = how orgs use tools for value.
+\item \textbf{MIS Triangle} = Business + Technology + Strategy. \textbf{Three dimensions of IS} = \textbf{Organizations, Management, Technology} --- must be balanced to create value.
+\item \textbf{Sociotechnical view:} final design balances a \textbf{technology track} and an \textbf{organization track} (alternatives 1/2/3 on each). Neither alone is sufficient.
+\item IS create value \textbf{primarily by changing business processes and management decision making}; require significant \textbf{organizational and management} investment, not just IT.
+\item \textbf{4 functional areas:} Sales \& Marketing \,\textperiodcentered\, Manufacturing \& Production \,\textperiodcentered\, Finance \& Accounting \,\textperiodcentered\, Human Resources.
+\item \textbf{3 organizational levels:} \textbf{Operational} (elementary activities and transactions) \,\textperiodcentered\, \textbf{Management} (monitoring, controlling, decision-making, administrative) \,\textperiodcentered\, \textbf{Strategic} (senior mgmt, strategic issues).
+\item Level examples: \textbf{Order processing / machine control = operational} \,\textperiodcentered\, Pricing analysis, production planning = management \,\textperiodcentered\, 5-year sales forecast, facilities location = strategic.
+\item \textbf{Order processing} = Sales \& Marketing \textbf{and} operational-level system (both).
+\item \textbf{T:} management-level systems support decision-making. \textbf{T:} IS enhance business processes; processes can be a \textbf{source of strength or liability}; processes run \textbf{across} functional areas.
+\item \textbf{TRAP (Ch1 Q3):} IS do \textbf{NOT} "transform operational managers into senior managers." Real values = change processes for profit, change processes for better culture, give managers more input about current operations, focus on any one of the 4 functional areas.
+\item \textbf{Interdependence:} what the organization \textit{wants} to do depends on what its \textbf{systems permit}.
+\item \textbf{BPA (business process automation):} automate repetitive workflows $\rightarrow$ fewer errors, frees people for higher tasks (order system: stock check $\rightarrow$ invoice $\rightarrow$ payment $\rightarrow$ shipment).
+\item \textbf{MIS literacy} lets managers: make informed tech decisions aligned to goals \,\textperiodcentered\, communicate with IT staff \,\textperiodcentered\, evaluate \textbf{costs, risks, opportunities}.
+\item \textbf{IT infrastructure} = shared technology resources and services underlying a firm's IS --- the "digital backbone."
+\end{kc}
+\chsec{Ch 2 \textbf{\textbar} Digital Infrastructure}
+\fig{figs/ch02a.png}
+\fig{figs/ch02b.png}
+\fig{figs/ch02c.png}
+\textbf{Hardware \& architecture}\par
+\begin{kc}
+\item \textbf{Von Neumann (1940s), 3 ideas:} stored-program concept (instructions \textit{and} data in memory) \,\textperiodcentered\, five components \,\textperiodcentered\, sequential processing.
+\item \textbf{Furious Five:} CPU, memory, input, output, \textbf{communications devices}; connected by \textbf{buses}. \textbf{CPU = Control Unit + ALU} --- so the \textbf{CPU includes the control unit}, not the reverse.
+\item \textbf{F (Ch2 Q5):} "the control unit of a computer includes the CPU" --- reversed, but it was \textit{not} the answer; \textbf{the false statement was "RAM is part of secondary storage."}
+\item \textbf{T:} touch screen = \textbf{input} device \,\textperiodcentered\, NICs \textbf{assist communication} \,\textperiodcentered\, modems = part of \textbf{communication infrastructure} \,\textperiodcentered\, communications devices act as \textbf{both} input and output.
+\item \textbf{Instruction cycle:} \textbf{Fetch $\rightarrow$ Decode $\rightarrow$ Execute}. \textbf{Pipelining} = split into N stages, up to N$\times$ throughput; modern CPUs \textbf{20+ stages}. Efficiency = doing more \textbf{at the same time}, not working faster.
+\item \textbf{Server} is defined by the \textbf{role} it plays (serving resources to clients), \textbf{not} by physical design. Types: file, database, web, application.
+\item \textbf{Mainframe:} very large, since the \textbf{1960s}, huge transaction volumes, "\textbf{five nines}" reliability, runs legacy code (banking, airline reservations).
+\item \textbf{Supercomputer} = massive speed/parallelism (Deep Blue, Summit). \textbf{Embedded} = microcontrollers in appliances/cars.
+\item \textbf{Datacenter support:} cooling \,\textperiodcentered\, redundant power + generators \,\textperiodcentered\, high-speed fibre \,\textperiodcentered\, physical security (biometrics, cages, surveillance).
+\item \textbf{Five-layer stack (bottom$\rightarrow$top):} Hardware $\rightarrow$ Operating System $\rightarrow$ Enterprise Systems $\rightarrow$ Applications $\rightarrow$ \textbf{Interfaces}.
+\item \textbf{OS} = bridge between applications and hardware; manages resources, memory, scheduling. \textbf{Open source} = source code freely available (Linux, Apache, MySQL, Hadoop, Kubernetes).
+\end{kc}
+\textbf{Storage --- highest-yield table}\par
+\begin{kc}
+\item \textbf{Primary} (registers, cache, \textbf{RAM}, ROM): \textbf{directly accessible by CPU} \,\textperiodcentered\, \textbf{volatile} \,\textperiodcentered\, holds \textbf{OS, active programs, active data} \,\textperiodcentered\, fast, small, expensive \,\textperiodcentered\, \textbf{data is lost on a crash / power loss}.
+\item \textbf{Secondary} (HDD, SSD, optical, tape, cloud): \textbf{not} directly accessible --- must be \textbf{copied to primary before processing} \,\textperiodcentered\, \textbf{non-volatile} \,\textperiodcentered\, large, cheap per GB, slow.
+\item \textbf{F:} primary not accessible by CPU \,\textperiodcentered\, secondary is volatile \,\textperiodcentered\, secondary can be accessed directly \,\textperiodcentered\, \textbf{RAM is secondary}. \textbf{T:} secondary stores the OS \textit{for the long term}, but the exam's true statement was \textbf{"data of primary storage is lost when there is a computer crash."}
+\item \textbf{Caching} = \textbf{prediction/preloading} into faster storage; CPU cache accuracy \textbf{>99\%}. No single device is fast + cheap + huge $\rightarrow$ hence the hierarchy.
+\item \textit{Skip per instructor: RAID, SSD-vs-HDD internals.}
+\end{kc}
+\textbf{Networking}\par
+\begin{kc}
+\item \textbf{Network} = 2+ connected digital devices sharing resources. Each machine has a \textbf{NIC}; the \textbf{NOS} routes/manages communications and coordinates resources.
+\item \textbf{Switch} = filters and forwards data \textbf{within} a LAN (some intelligence) \,\textperiodcentered\, \textbf{Router} = sends packets \textbf{between different networks} \,\textperiodcentered\, \textbf{Access point} = wireless access.
+\item \textbf{LAN} = \textbf{small geographic area, privately owned/managed, high speed} (office + printer). \textbf{WAN} = large area, connects multiple LANs (bank branches). \textbf{Internet} = largest WAN, \textbf{decentralized, no single owner}.
+\item \textbf{Client/server} = distributed processing; clients linked by a network controlled by a \textbf{server} that sets communication rules and gives every client an \textbf{address}.
+\item \textbf{Packet switching:} messages broken into \textbf{packets}, sent over \textbf{different available paths}, \textbf{reassembled at the destination}. \textbf{T:} supports networking \,\textperiodcentered\, needs identification numbers \,\textperiodcentered\, needs destinations identified \,\textperiodcentered\, assists routing. \textbf{TRAP (Ch2 Q10):} "packet switching is no longer in use with modern computers" is the \textbf{false} one.
+\item \textbf{Protocol} = rules governing transmission. \textbf{TCP/IP}: \textbf{TCP establishes the connection}, \textbf{IP handles delivery of packets}; breaks messages into packets, routes, reassembles.
+\item \textbf{HTML} (page standard) \,\textperiodcentered\, \textbf{HTTP} (browser requests pages from host server) \,\textperiodcentered\, \textbf{URL} (address of a page).
+\item \textbf{Intranet} = internal org network, protected by \textbf{firewalls}. \textbf{Extranet} = \textbf{authorized outsiders} (vendors, customers) get \textbf{limited access} to the intranet. $\rightarrow$ \textbf{F: "outsiders cannot be given access to a company intranet."}
+\item \textbf{VPN} = private network configured \textbf{within a public network} to take advantage of \textbf{economies of scale} and facilities of larger networks; secure point-to-point over the Internet; \textbf{cheaper, more flexible, greater bandwidth} than non-IP networks. \textbf{T: economies of scale is a motivation for a VPN.}
+\item \textbf{Wi-Fi (802.11)} benefits: low-cost wireless LANs, hot spots. Challenges: \textbf{security} and \textbf{interference}. \textbf{Bluetooth = 802.15 (PAN)} \,\textperiodcentered\, \textbf{WiMAX = 802.16}.
+\item \textbf{RFID: T --- tags require a reader to be interpreted.}
+\item \textbf{DNS} = name $\rightarrow$ IP, the "phone book of the Internet."
+\item \textbf{Moore's Law (Moore):} computing power doubles about every \textbf{18 months} while price halves. \textbf{Metcalfe's Law:} network value grows with the \textbf{square of the number of users}. \textit{(Q: "computing power doubles every 18 months" $\rightarrow$ }\textit{Moore}\textit{, not Metcalfe/Turing/Berners-Lee/von Neumann.)}
+\end{kc}
+\textbf{Cloud and modern infrastructure}\par
+\begin{kc}
+\item \textbf{Cloud} = computing resources delivered over the Internet. \textbf{Pros:} scalability, cost savings (pay-as-you-go), accessibility, reliability. \textbf{Cons/risks:} security \& privacy of sensitive data offsite, \textbf{vendor lock-in}, downtime/outages, legal/compliance (data residency).
+\item \textbf{Models:} \textbf{IaaS} (AWS, Azure) \,\textperiodcentered\, \textbf{PaaS} (App Engine) \,\textperiodcentered\, \textbf{SaaS} (Gmail, Salesforce, M365). Cloud = \textbf{client/server at scale}.
+\item \textbf{Virtualization} = one physical machine $\rightarrow$ many \textbf{VMs} (managed by a hypervisor): efficiency, flexibility, scalability, reliability (move VMs to recover).
+\item \textbf{Utility / on-demand computing} = offload peak processing to a remote large-scale centre. \textbf{Grid computing} = chain geographically remote computers to work in \textbf{parallel} for short-term large capacity, instead of buying a mainframe/supercomputer.
+\item \textbf{Edge computing} = process data \textbf{closer to its source}, saving bandwidth/latency (self-driving car sensors, IoT).
+\item \textbf{Middleware / legacy systems:} "legacy systems may need middleware" = \textbf{older systems may need to be connected to newer systems using special software.}
+\item \textbf{Autonomic computing: T --- an industry-wide effort to build systems that configure, heal and protect themselves.} Context: \textbf{30--50\%} of IT budget goes to preventing/recovering from crashes; \textbf{operator error} is the most common cause.
+\end{kc}
+\chsec{Ch 3 \textbf{\textbar} Organizations \& Strategy}
+\fig{figs/ch03a.png}
+\fig{figs/ch03b.png}
+\fig{figs/ch03c.png}
+\begin{kc}
+\item \textbf{Organization} (technical view) = a \textbf{stable, formal social structure that takes resources from the environment and processes them to produce outputs}. $\rightarrow$ \textbf{T.}
+\item \textbf{Behavioural definition} emphasizes the \textbf{balance of obligations, responsibilities and privileges} (not headcount, departments, or outsourcing).
+\item \textbf{Structural characteristics of all organizations:} clear \textbf{division of labour} \,\textperiodcentered\, \textbf{hierarchy} \,\textperiodcentered\, \textbf{explicit rules and procedures}.
+\item \textbf{SOPs / routines} = \textbf{precise rules, procedures and practices}, developed to cope with \textbf{virtually all expected situations}, and \textbf{rules of thumb} in selected situations $\rightarrow$ the answer is \textbf{all of the above}. Business processes = \textbf{collections of routines}.
+\item \textbf{Organizational politics} = political struggle for \textbf{resources}; IT investments are \textbf{politically charged events}.
+\item \textbf{Organizational culture} = the \textbf{central values and norms} / fundamental assumptions about \textbf{what products the organization should produce}. Threatening cultural assumptions $\rightarrow$ \textbf{resistance}. \textit{(Not ethnic backgrounds, not labour-vs-management, not PR arts sponsorship.)}
+\item \textbf{IT changes the balance of rights and responsibilities:} who \textbf{owns} information \,\textperiodcentered\, who can \textbf{access and update} it \,\textperiodcentered\, who \textbf{makes decisions} about whom, what, when, how.
+\item \textbf{Economic impacts:} IT \textbf{lowers transaction costs} (links to external suppliers); \textbf{agency theory} --- employees need supervision, IT \textbf{lowers agency costs} by cutting the cost of acquiring/analyzing information.
+\item \textbf{Flattening organizations:} IS reduce the number of levels by letting managers \textbf{supervise more workers} and giving \textbf{lower-level employees more decision-making authority}.
+\item \textbf{Planning an IS --- factors:} organizational environment \,\textperiodcentered\, structure (hierarchy, specialization, routines, business processes) \,\textperiodcentered\, culture and politics \,\textperiodcentered\, type of organization and \textbf{leadership style} \,\textperiodcentered\, groups affected and \textbf{worker attitudes} \,\textperiodcentered\, the tasks/decisions/processes the IS will assist.
+\item \textbf{Porter's Competitive Forces (5):} \textbf{traditional competitors, new market entrants, substitute products \& services, customers, suppliers.} Strategic position is set by direct competition \textbf{plus these four other forces}.
+\item \textbf{Competitive advantage} = provide \textbf{more value} to customers, or the \textbf{same value at a lower price}.
+\item \textbf{IS strategies vs the forces (5):} low-cost leadership \,\textperiodcentered\, product differentiation \,\textperiodcentered\, focus on market niche \,\textperiodcentered\, strengthen customer \& supplier \textbf{intimacy} \,\textperiodcentered\, \textbf{lock in customers}.
+\item \textbf{Value chain model} --- highlights where competitive strategies apply and where IS have most impact. Used to: \textbf{increase operational efficiency \,\textperiodcentered\, lower operational costs \,\textperiodcentered\, create new products/services \,\textperiodcentered\, enhance market penetration \,\textperiodcentered\, lock in customers and suppliers.}
+\begin{kc}
+\item \textbf{Primary activities} = produce/deliver product, create customer value: inbound logistics, operations, outbound logistics, \textbf{marketing \& sales}, service.
+\item \textbf{Secondary/support activities} = infrastructure: management, administration, \textbf{human resources}, technology development, procurement.
+\item Decide: \textbf{which IT \,\textperiodcentered\, where to add value \,\textperiodcentered\, what value is added.}
+\item \textbf{TRAP (Ch3 Q10):} the value chain has \textbf{no} concern for "\textbf{how to encourage customers to examine competing organizations}."
+\end{kc}
+\item \textbf{Value web} = networked system that \textbf{synchronizes the value chains of business partners} in an industry to respond rapidly to supply/demand changes (extends the value chain).
+\item \textbf{Synergies} (combine business units) \,\textperiodcentered\, \textbf{core competencies} (enhance what you do best) \,\textperiodcentered\, \textbf{network-based strategies} (network economics).
+\item \textbf{Three levels of strategy: Business} (single firm, related products) \,\textperiodcentered\, \textbf{Firm} (multidivisional --- synergies + core competencies) \,\textperiodcentered\, \textbf{Industry} (ecosystem; \textbf{information partnerships} e.g. \textbf{Air Canada + CIBC / Aeroplan}).
+\item \textbf{Costs:} \textbf{CapEx} (one-time: hardware, licences) vs \textbf{OpEx} (recurring: cloud subs, salaries, electricity). \textbf{Hidden costs:} downtime, obsolescence, integration, \textbf{switching costs}.
+\item \textbf{TCO} = total cost over the whole lifetime (purchase, implementation, operation, support, training, upgrades, disposal, hidden). \textbf{80/20 rule:} \textasciitilde{}20\% acquisition, \textasciitilde{}80\% afterwards. \textbf{T (Ch3 Q7): TCO's downside is focusing on tangible benefits and excluding intangible ones} --- it minimizes cost rather than maximizing value.
+\item \textbf{ROI} (return vs cost) \,\textperiodcentered\, \textbf{Payback period} (time to pay for itself) \,\textperiodcentered\, \textbf{NPV} \,\textperiodcentered\, benchmarking against peers.
+\item \textbf{Balanced Scorecard / scorecards:} aligns IT with business goals and looks at value in \textbf{multiple dimensions, not just dollars}. $\rightarrow$ \textbf{F: "scorecards focus entirely on the costs \dots{} dollars and cents."}
+\item \textbf{Strategic value of IT = agility:} the extent to which \textbf{decisions can be made on the fly, whenever needed to handle a new business concern}; plus innovation and customer experience.
+\item \textbf{Sourcing models:} in-house (control, costly) \,\textperiodcentered\, \textbf{open source} \,\textperiodcentered\, outsourcing (third-party vendor) \,\textperiodcentered\, cloud.
+\item \textbf{Open-source hidden costs = all of the above:} no support for \textbf{patching vulnerabilities} \,\textperiodcentered\, \textbf{no vendor to hold accountable} \,\textperiodcentered\, IT dept \textbf{still must understand it} to integrate with the firm \,\textperiodcentered\, must \textbf{handle updates/releases}; plus fragmentation. "Free is not so free."
+\item \textbf{Why IT projects fail:} \textbf{scope creep} \,\textperiodcentered\, poor/careless \textbf{requirements} \,\textperiodcentered\, \textbf{lack of governance} \,\textperiodcentered\, \textbf{employee resistance to change} \,\textperiodcentered\, \textbf{lack of end-user involvement} \,\textperiodcentered\, \textbf{failure to plan for possible attacks} \,\textperiodcentered\, vendor lock-in and hidden contract costs.
+\begin{kc}
+\item \textbf{TRAP (Ch3 Q8):} "\textbf{designing projects to complete on time}" is \textbf{not} a cause of failure.
+\end{kc}
+\item \textbf{Governance \& risk matter:} poorly managed IT creates significant organizational risk (Healthcare.gov; \textbf{Delta 2024 outage}). New challenges: green agenda, AI, more cloud. Also: it is critical \textbf{not simply to revise but to reimagine} processes.
+\item \textit{Skip per instructor: COBIT and the other governance-model acronyms in the Managing Risks section.}
+\end{kc}
+\chsec{Ch 4 \textbf{\textbar} Databases \& Analytics}
+\fig{figs/ch04a.png}
+\fig{figs/ch04b.png}
+\begin{kc}
+\item \textbf{Problems with traditional file environments:} \textbf{data redundancy} (duplicate data in multiple files/locations) \,\textperiodcentered\, \textbf{data inconsistency} (same attribute has different values) \,\textperiodcentered\, \textbf{program-data dependence} (changes in programs require changes to data and vice versa) \,\textperiodcentered\, \textbf{lack of flexibility} (routine reports yes, \textbf{ad-hoc reports no}) \,\textperiodcentered\, \textbf{poor security} (no knowledge of who accesses/changes data) \,\textperiodcentered\, \textbf{lack of data sharing and availability}.
+\item \textbf{F (Ch4 Q9): data redundancy is NOT beneficial for end users} --- it is the same data stored in more than one place and causes inconsistency.
+\item \textbf{DIKW:} Data $\rightarrow$ Information $\rightarrow$ Knowledge $\rightarrow$ \textbf{Wisdom}.
+\item \textbf{Database types:} conventional catalogues \,\textperiodcentered\, flat files \,\textperiodcentered\, hierarchical \,\textperiodcentered\, network \,\textperiodcentered\, \textbf{relational} (course focus) \,\textperiodcentered\, object-oriented.
+\item \textbf{Relational DBMS} = represents data as \textbf{two-dimensional tables called relations}; relates data across tables via a \textbf{common data element}. Examples: Access, DB2, Oracle, MS SQL Server, MySQL.
+\item \textbf{Data hierarchy:} data values $\rightarrow$ \textbf{field (column, an attribute)} $\rightarrow$ \textbf{record (tuple, row)} $\rightarrow$ \textbf{table (file)} $\rightarrow$ \textbf{database}. A \textbf{field name labels each column}.
+\item Field types: \textbf{strings, numeric, specific formats (dates)}.
+\item \textbf{The three operations --- memorize by rows/columns/tables:}
+\begin{kc}
+\item \textbf{SELECT} = subset of \textbf{ROWS} meeting criteria (e.g. all parts purchased \textbf{in Manitoba}).
+\item \textbf{PROJECT} = subset of \textbf{COLUMNS} $\rightarrow$ a new smaller table.
+\item \textbf{JOIN} = combines tables; \textbf{requires a field in common} between them. \textbf{T: a key advantage of relational DBs is the join, letting different tables be related.}
+\item Typical 3-step ad-hoc report: \textbf{JOIN $\rightarrow$ SELECT $\rightarrow$ PROJECT}.
+\item \textit{Quiz nuance (Ch4 Q5): "all my January sales" needed }\textit{employee number to be a column / a field name of the table}\textit{ plus a }\textit{SELECT restricting employee number}\textit{ --- the accepted answer bundled the column-exists options with }\textit{select}\textit{, not project.}
+\end{kc}
+\item \textbf{Keys: primary key} = unique identifier (a field or set of fields), required by each table. \textbf{Foreign key} = refers to the primary key of another table.
+\item \textbf{Design:} \textbf{conceptual design} = abstract model from a \textbf{business} perspective \,\textperiodcentered\, \textbf{physical design} = how data is structured on \textbf{storage media} \,\textperiodcentered\, \textbf{ER diagram} = documents entities and relationships (one-to-many etc.) \,\textperiodcentered\, \textbf{normalization} = create \textbf{small stable structures} from complex groups of data.
+\item \textbf{DDL} = specifies \textbf{content and structure}, defines each data element. \textbf{DML} = \textbf{processes/extracts} data (SQL). \textbf{Data dictionary} = stores definitions of data elements and characteristics, \textbf{can indicate usage and OWNERSHIP} $\rightarrow$ the place to look up \textbf{who owns a table}.
+\item \textbf{T: SQL is a query language for relational databases.}
+\item \textbf{Distributed database} = stored in \textbf{more than one physical location}: reduces vulnerability of a single central site \,\textperiodcentered\, increases responsiveness for local users \,\textperiodcentered\, can run on smaller/cheaper computers \,\textperiodcentered\, \textbf{depends on high-quality telecommunications lines}.
+\item \textbf{OLAP = multidimensional data analysis. T: lets managers see different views of the same data in multidimensional format.}
+\item \textbf{Data warehouse} = massive database of \textbf{current and historical} data, \textbf{standardized into a common data model}, consolidated \textbf{across the entire enterprise} for management analysis and decision making. \textbf{Inmon:} \textit{subject-oriented, integrated, time-variant, non-volatile}, used primarily for organizational decision making. Analogy: \textbf{library}.
+\item \textbf{Data mart} = department-specific subset of the warehouse.
+\item \textbf{ETL = Extract $\rightarrow$ Transform $\rightarrow$ Load}: the bridge from \textbf{OLTP} (run the business; current, frequent small updates) to \textbf{OLAP} (analyze the business; historical, aggregated, read-heavy).
+\item \textbf{Star schema} = central fact table + \textbf{denormalized} dimension tables $\rightarrow$ simpler, faster. \textbf{Snowflake} = dimensions \textbf{normalized} into related tables $\rightarrow$ less redundancy/storage, more complex, slower.
+\item \textbf{Data mining} = tools to analyze large pools of data, \textbf{find hidden patterns and infer rules to predict trends}.
+\item \textbf{Big data = too large, too fast, too varied for traditional databases. 4 Vs: Volume, Velocity, Variety, Veracity} (quality). \textit{Careful: some slides list only 3 Vs, with Veracity added in the body.}
+\item \textbf{Data lake} = stores \textbf{raw data in its original format} (structured + unstructured), \textbf{flexible and scalable but not very structured / less organized}. Analogy: \textbf{messy box of documents}. $\rightarrow$ \textbf{Best answer for coping with big data: a data lake, capable of handling large size but not very structured.} Frameworks: Hadoop, Spark. Many firms use warehouse \textbf{and} lake.
+\item \textbf{4 types of analytics:} \textbf{Descriptive} --- what happened \,\textperiodcentered\, \textbf{Diagnostic} --- why \,\textperiodcentered\, \textbf{Predictive} --- what is likely \,\textperiodcentered\, \textbf{Prescriptive} --- what should we do.
+\item \textbf{BI vs BA:} \textbf{BI = descriptive}, dashboards/pivots ("rear-view mirror"). \textbf{BA = diagnostic + predictive + prescriptive} (stats, data mining, ML, optimization).
+\item \textbf{Data quality --- desired properties: accuracy, completeness, consistency, being up to date, supporting timely decisions.} \textbf{ACCT = Accuracy, Completeness, Consistency, Timeliness.} "Garbage in, garbage out." \textbf{TRAP (Ch4 Q2): "slow processing" is NOT a data-quality property.}
+\item \textbf{Information policy} = the organization's rules for \textbf{sharing, disseminating, acquiring, standardizing, classifying, inventorying} information. \textbf{Data administration} = the specific policies/procedures for managing data \,\textperiodcentered\, \textbf{data governance} = the accountability/control framework \,\textperiodcentered\, \textbf{database administration} = technical management of the DBMS.
+\item \textbf{Governance rests on 4 pillars: Ownership \,\textperiodcentered\, Policies \,\textperiodcentered\, Privacy \& Security \,\textperiodcentered\, Compliance.} \textbf{MDM} = single source of truth for core data. \textbf{Data owners} are accountable for accuracy; \textbf{data stewards} do day-to-day monitoring.
+\item \textbf{Data quality audit} = \textbf{structured survey of the accuracy and completeness} of data in an IS. \textbf{Data cleansing} = detecting and correcting inaccurate/corrupt data.
+\item \textbf{Data audit governance (Ch4 Q8): it should be a JOINT decision of the CTO and the CEO} --- not the IT unit alone, not the CTO alone, not only when the government mandates it, and not only when adding a table.
+\item \textbf{Laws:} \textbf{GDPR} (EU, "right to be forgotten") \,\textperiodcentered\, \textbf{PIPEDA} (Canada).
+\end{kc}
+\chsec{Ch 5 \textbf{\textbar} Enterprise Systems}
+\fig{figs/ch05a.png}
+\fig{figs/ch05b.png}
+\fig{figs/ch05c.png}
+\begin{kc}
+\item \textbf{Two views: vertical} = by organizational \textbf{level}; \textbf{horizontal} = by \textbf{functional area}. Enterprise systems integrate both.
+\item \textbf{TPS --- operational:} routine, \textbf{high-volume, repetitive, structured} day-to-day transactions; \textbf{speed, accuracy, reliability} critical; the \textbf{link between real-world events and the digital record}; foundation for all higher systems. Examples: sales, payroll, enrollments, online orders. Two kinds: \textbf{OLTP} (immediate --- ATM, booking, checkout) and \textbf{batch} (payroll runs, monthly billing, end-of-day settlement).
+\item \textbf{MIS --- middle managers:} \textbf{generates reports}, summarizes TPS data, standardized and \textbf{periodic} (daily/weekly/monthly), supports \textbf{structured/routine} decisions, monitoring and control. Sales trends, budget summaries, inventory summaries.
+\begin{kc}
+\item \textbf{F (Ch5 Q9): an MIS is NOT for handling unexpected tasks or imagining other paths for the firm} --- that is DSS/ESS territory.
+\end{kc}
+\item \textbf{DSS --- analytical:} analyzes data for \textbf{semi-structured/unstructured} problems; \textbf{"what-if" questions}, modelling, simulation; interactive, supports judgment. Pricing analysis, inventory planning, forecasting sales if prices change 10\%. $\rightarrow$ \textbf{T: what-if analysis is a core DSS process.}
+\item \textbf{ESS/EIS --- strategic, senior executives:} highly summarized \textbf{dashboards/KPIs}, \textbf{long-term planning}, enables \textbf{strategic planning for competitive advantage}, needs \textbf{effective interfaces} to display suggestions, \textbf{may integrate data external to the organization}, balanced scorecards, competitive intelligence.
+\begin{kc}
+\item \textbf{TRAP (Ch5 Q3): ESS are NOT intended to support groupwork between different levels of management.}
+\end{kc}
+\item \textbf{What distinguishes TPS from MIS/DSS/ESS: (a) run at the operational level AND (b) close tie to actual transactions --- both a) and b)}, not managerial decision making.
+\item \textbf{Pyramid view} (Strategic/ESS $\rightarrow$ Tactical/DSS $\rightarrow$ Managerial/MIS $\rightarrow$ Operational/TPS): useful because \textbf{(a)} it shows whether a level involves \textbf{many or few employees} and \textbf{(b)} \textbf{which layer may need to make use of which other layer} $\rightarrow$ \textbf{both}.
+\item \textbf{Enterprise application} = an IS in use \textbf{across different organizational levels} and \textbf{encompassing several functional areas}. (Not a value chain, not a competitive forces model.)
+\item \textbf{Enterprise systems} = shared database; customer/employee/product records stored \textbf{once} and accessed by everyone $\rightarrow$ \textbf{"single source of truth."} Silo problems solved: duplicate data, inconsistent records, inefficient processes.
+\item \textbf{ERP} = internal integration, the "backbone"; \textbf{modules: finance/accounting, HR, operations \& logistics, procurement, manufacturing \& production, sales}. Vendors SAP, Oracle, Microsoft Dynamics.
+\begin{kc}
+\item \textbf{Ch5 Q7: "Operations and Logistics" as an ERP module maps to BOTH manufacturing AND production.}
+\end{kc}
+\item \textbf{CRM} = outward to \textbf{customers}: sales force automation, customer service, marketing campaign management (Salesforce, HubSpot).
+\begin{kc}
+\item \textbf{CRM encompasses all of the above:} increase \textbf{customer satisfaction} \,\textperiodcentered\, \textbf{competitive advantage} over other organizations \,\textperiodcentered\, provide \textbf{avenues for customers to give information} to the organization \,\textperiodcentered\, examine whether customers are abandoning the firm (\textbf{churn}).
+\item \textbf{RFM analysis = Recency, Frequency, Monetary.}
+\end{kc}
+\item \textbf{SCM} = outward to \textbf{suppliers/logistics}: inventory, supplier management, distribution. \textbf{Bullwhip effect} = small changes in customer demand cause \textbf{larger swings in orders/inventory up the chain}.
+\item \textbf{Wireless CRM:} field staff access account records anytime/anywhere, \textbf{update the customer database instantaneously}, receive \textbf{alerts} to important events, enter/update transactions on the go.
+\item \textbf{T (Ch5 Q6):} even with distinct systems running, a key management aim is a \textbf{vision for how the systems collectively suggest best practices overall}.
+\item End-to-end workflows: \textbf{order-to-cash, hire-to-pay, procure-to-pay, record-to-report}. Functional systems: Marketing \& Sales (\textbf{SFA}), Operations (\textbf{MRP}), Finance \& Accounting, HR (\textbf{ATS, HRIS}).
+\end{kc}
+\chsec{Ch 6 \textbf{\textbar} Business Processes \& Change}
+\fig{figs/ch06a.png}
+\fig{figs/ch06b.png}
+\fig{figs/ch06c.png}
+\begin{kc}
+\item *\textit{Goals of process improvement: reduce costs and delays \,\textperiodcentered\, eliminate redundancies and errors \,\textperiodcentered\, improve CUSTOMER }and\textit{ EMPLOYEE satisfaction.}*
+\begin{kc}
+\item \textbf{Ch6 Q1 (missed on quiz):} "reduce possible resistance from employees" was marked \textbf{wrong as the EXCEPT choice}, so the key is \textbf{"all of these are motivations for changing BPs"} --- employee-side benefits count as motivations too.
+\end{kc}
+\item \textbf{Four kinds of organizational change, increasing risk/reward:}
+\begin{kc}
+\item \textbf{Automation (BPA)} = \textbf{mechanizing procedures to speed up existing tasks} (does not change the process itself).
+\item \textbf{Rationalization of procedures} = after automating, cumbersome elements appear $\rightarrow$ \textbf{streamline the SOPs}.
+\item \textbf{BPR} = \textbf{analysis and radical redesign of business processes} to reorganize workflows and reduce waste and repetitive tasks ("why do we even do it this way?").
+\item \textbf{Paradigm shift = digital transformation} = \textbf{radical reconceptualization of the nature of the business and of the organization}.
+\item \textbf{T (Ch6 Q2): radical change to BPs is justified when the organization plans a significant change in goals.}
+\end{kc}
+\item \textbf{BPR must be done carefully because (both a and b):} management \textbf{and} technology experts should decide \textbf{together} (worth doing for the business \textit{and} feasible), \textbf{and} management must do \textbf{financial planning for the case where the effort fails}. \textbf{TRAP:} BPR is \textbf{not} "always slow moving."
+\item \textbf{BPM} = methodology and tools for \textbf{revising} processes enabling \textbf{continual improvement}; \textbf{incremental changes required simultaneously in many areas}; includes \textbf{workflow management} (documents move easily/efficiently) and \textbf{process mapping tools}.
+\item \textbf{TQM} = quality control as an \textbf{end in itself} with \textbf{responsibility shared by all people} in the organization; \textbf{continuous incremental improvements} rather than large change. $\rightarrow$ the term for "\textbf{shared responsibility view of the quality of implemented business processes.}"
+\item \textbf{Benchmarking} = setting \textbf{strict standards} for products/services/activities and \textbf{measuring performance against} them.
+\item \textbf{Testing phases:} \textbf{Unit (program) testing = test each program/component separately} \,\textperiodcentered\, \textbf{System testing = the IS as a whole, do discrete modules function together as planned} \,\textperiodcentered\, \textbf{Acceptance testing = final certification that the system is ready for production use.}
+\begin{kc}
+\item \textbf{TRAPS:} acceptance testing is \textit{not} "preliminary coding revealed no errors"; system testing is \textit{not} "checking the hardware isn't faulty"; testing \textbf{is} part of development and consumes a \textbf{large} part of it.
+\end{kc}
+\item \textbf{Four conversion strategies:} \textbf{Parallel} (old and new run together) \,\textperiodcentered\, \textbf{Direct cutover} (switch immediately) \,\textperiodcentered\, \textbf{Pilot study} (introduce in \textbf{certain areas} of the organization first) \,\textperiodcentered\, \textbf{Phased approach} (in stages).
+\begin{kc}
+\item \textbf{T (Ch6 Q8):} running the current prototype \textbf{only in specific areas} to gauge user satisfaction is a good way to judge a conversion $\rightarrow$ that is the \textbf{pilot study}.
+\end{kc}
+\item \textbf{Production} = stage after installation and conversion; reviewed by users and technical specialists against original goals; may include a \textbf{post-implementation audit} (formal review of how well objectives were met).
+\item \textbf{Maintenance} = changes to hardware, software, documentation or procedures to \textbf{correct errors, meet new requirements, or improve processing efficiency}. New hardware/software integration also drives it.
+\begin{kc}
+\item \textbf{TRAP (Ch6 Q7):} "customers may prefer a \textbf{slower} system in order to understand its output" is \textbf{not} a reason for maintenance.
+\end{kc}
+\item \textbf{Structured methodologies:} step-by-step, \textbf{top-down}, most abstract $\rightarrow$ most specific; \textbf{separate data from processes}.
+\begin{kc}
+\item \textbf{T (Ch6 Q9):} when finalizing systems development decisions, consider \textbf{both the data processed and the algorithms} that process it.
+\end{kc}
+\item \textbf{Traditional systems life cycle (SDLC):} phased formal stages, \textbf{formal division of labour} between end users and IS specialists, emphasizes \textbf{formal specifications and paperwork}, used for \textbf{large complex systems needing tight controls}.
+\item \textbf{Prototyping} = build experimental systems \textbf{rapidly} for end users to evaluate; successful versions can become production systems. \textbf{RAD} = tools for fast development; \textbf{JAD} accelerates further. \textbf{Component-based development} = assemble and integrate \textbf{existing software components}.
+\item \textbf{Information systems plan} --- a good plan considers \textbf{all of the above}: whether systems \textbf{support current business plans/goals} \,\textperiodcentered\, whether they are \textbf{flexible enough for new directions} \,\textperiodcentered\, whether they are \textbf{financially feasible}. Also identifies direction, rationale, current situation, management strategy, implementation plan, budget.
+\item \textbf{Enterprise analysis} = examines the whole organization's units, functions, processes, data elements. \textbf{CSFs} = operational goals believed to assure success. \textbf{Portfolio analysis} = where the firm is investing in IT, assigning \textbf{risk and benefit} profiles. \textbf{Scoring models} --- the most important outcome is \textbf{not the score but agreement on the criteria}.
+\item \textbf{Capital budgeting:} \textbf{tangible benefits} can be quantified in money; \textbf{intangible benefits} cannot be immediately quantified but may lead to quantifiable gains. \textbf{ROPM} = an option is the \textbf{right but not the obligation} to act later.
+\item \textbf{Project risk dimensions: project size \,\textperiodcentered\, project structure \,\textperiodcentered\, experience with technology.} Controlling risk: manage technical complexity, formal planning/control tools, \textbf{increase user involvement and overcome user resistance}, \textbf{sociotechnical design}.
+\item \textbf{Change management:} \textbf{60--70\% of change initiatives fail}; main causes = \textbf{employee resistance} and \textbf{lack of visible leadership support}. \textbf{Leavitt's Diamond: People \,\textperiodcentered\, Tasks \,\textperiodcentered\, Structure \,\textperiodcentered\, Technology} --- a change in one ripples to the others. Resistance types: \textbf{Absorb / Deflect / Defeat}. Communicate to \textbf{Head (rationale) \,\textperiodcentered\, Heart (fairness, meaning) \,\textperiodcentered\, Hands (skills, training)} --- most communications fail by addressing only the Head. \textbf{Stakeholders (power--interest): manage closely \,\textperiodcentered\, keep satisfied \,\textperiodcentered\, keep informed \,\textperiodcentered\, monitor.} \textbf{Gap analysis: as-is vs to-be.}
+\end{kc}
+\chsec{Ch 7 \textbf{\textbar} E-Business \& Platforms}
+\fig{figs/ch07a.png}
+\fig{figs/ch07b.png}
+\fig{figs/ch07c.png}
+\begin{kc}
+\item \textbf{Digital firm:} requires \textbf{information integration}, integrates with \textbf{customers and suppliers}; the \textbf{Internet is the key enabling technology} $\rightarrow$ new information-based products and \textbf{novel distribution channels}.
+\item \textbf{IT infrastructure role:} the Internet gives a \textbf{universal, easy-to-use set of technologies and standards adoptable by all organizations} --- "the power of information" for \textbf{both customers and merchants}.
+\item \textbf{Why e-commerce is different (7):} \textbf{Ubiquity \,\textperiodcentered\, Global reach \,\textperiodcentered\, Universal standards \,\textperiodcentered\, Richness \,\textperiodcentered\, Interactivity \,\textperiodcentered\, Information density \,\textperiodcentered\, Personalization/customization.}
+\item \textbf{Information asymmetry} = one party in a transaction has \textbf{more or better information} than the other.
+\item \textbf{Disintermediation} = removing organizations or business-process \textbf{layers/intermediaries}. $\rightarrow$ \textbf{T (Ch7 Q5):} the sweater slide showing better gains when \textbf{retailers are removed} demonstrates disintermediation.
+\item \textbf{Digital goods} = deliverable over a digital network; \textbf{marginal cost $\approx$ 0} (extra cost of one more unit), so copies/distribution are almost free $\rightarrow$ free apps, monetized by ads, data, in-app purchases, freemium.
+\item \textbf{Types of e-commerce: B2C} (retail direct to individuals) \,\textperiodcentered\, \textbf{B2B} (\textbf{sales of goods/services to other businesses} --- this is the one that \textbf{links to suppliers}) \,\textperiodcentered\, \textbf{C2C} (individuals selling privately, eBay) \,\textperiodcentered\, \textbf{M-commerce} (mobile).
+\item \textbf{Collaborative filtering} = compares a specific user's behaviour at a site with \textbf{data about other customers with similar interests} to predict what they'd like next, then \textbf{recommends}. $\rightarrow$ the answer for "similar-interest data leading to suggested purchases." \textit{(Not interactive marketing, not EDI, not an extranet.)}
+\item \textbf{Blog} = informal yet \textbf{structured} website where individuals publish stories, opinions and links --- a personal way of presenting information.
+\item \textbf{Communication \& community:} banner ads, pop-up ads, social networking, \textbf{social shopping}.
+\item \textbf{Extranets} allow \textbf{authorized users from outside the corporation} to access private intranets. \textbf{Private industrial network} links a firm digitally with \textbf{suppliers, distributors and partners} to streamline coordination.
+\item \textbf{MLB case (Ch7 Q1) = all of the above:} BPR can involve \textbf{moving to an online setting} \,\textperiodcentered\, \textbf{spending more on outside software can still increase overall profit} \,\textperiodcentered\, \textbf{tech expertise should blend with good managerial decisions}. (Problem: declining revenue/customer base, rising costs. Solutions: web + cell-phone ticketing, SAS customer analysis, site tracking $\rightarrow$ new sales channels, lower cost, community.)
+\item \textbf{BPA and BPR sit inside Production \& Operations}, which then lets e-business digital channels and analytics \textbf{scale}.
+\item \textbf{3 dimensions of e-business transformation: Product $\rightarrow$ Production \& Operations $\rightarrow$ Delivery \& Customer Interface.}
+\item \textbf{Digital platform} = \textbf{multi-sided marketplace} connecting different user groups; \textbf{does not own the core resources} (Uber, Airbnb, Shopify). E-business connects functions \textbf{within} the firm; \textbf{platformization} connects participants \textbf{beyond} it.
+\item \textbf{Network effects: direct} = value from more users on the \textbf{same} side \,\textperiodcentered\, \textbf{indirect} = value from complements on the \textbf{other} side. \textbf{Winner-takes-most} via network effects, \textbf{high switching costs}, and \textbf{data advantage}.
+\item \textbf{Revenue models:} subscription \,\textperiodcentered\, freemium \,\textperiodcentered\, \textbf{transaction/commission} \,\textperiodcentered\, advertising/data monetization.
+\item \textbf{Sharing economy:} \textbf{access replaces ownership}; works via high asset utilization, low marginal cost, network effects, and \textbf{trust as currency} (ratings, reviews, verified profiles).
+\item \textbf{Ecosystem: T (Ch7 Q4) --- when multiple stakeholders create value together on a platform, that is an ecosystem.} A platform \textbf{connects} participants; an ecosystem makes them \textbf{interdependent and innovative} (co-creation, collaboration). Current state: \textbf{competition between ecosystems}, not just between firms (iOS vs Android, AWS vs Azure, Netflix vs Disney+).
+\item \textbf{Platform risks: winner-takes-all dominance \,\textperiodcentered\, trust and safety (fraud, fake reviews, privacy) \,\textperiodcentered\, regulation and social responsibility (gig work, antitrust).}
+\end{kc}
+\chsec{Ch 8 \textbf{\textbar} IS Security}
+\fig{figs/ch08a.png}
+\begin{kc}
+\item \textbf{Security} = policies, procedures and technical measures to prevent \textbf{unauthorized access, alteration, theft or physical damage} to information systems. \textbf{Controls} = methods ensuring \textbf{safety of assets, reliability of records, adherence to standards}.
+\item \textbf{Where breaches happen:} \textbf{Client} --- unauthorized access, errors, viruses/spyware \,\textperiodcentered\, \textbf{Communication lines} --- \textbf{tapping, SNIFFING, message alteration, theft and fraud, radiation} \,\textperiodcentered\, \textbf{Corporate servers} --- hacking, viruses/worms, theft, vandalism, DoS \,\textperiodcentered\, \textbf{Corporate systems (HW/OS/SW)} --- theft/copying/alteration of data, hardware and software failure. Floods, fires and power failures can disrupt \textbf{any point} in the network.
+\begin{kc}
+\item \textbf{Ch8 Q2: sniffing occurs in the COMMUNICATION between client and server.}
+\end{kc}
+\item \textbf{T (Ch8 Q7): human, technical and environmental threats are all possible.} Human = phishing, insider misuse, social engineering (\textasciitilde{}\textbf{74\%} of incidents involve human error/manipulation; spam belongs here) \,\textperiodcentered\, Technical = malware, ransomware, DDoS, unpatched bugs \,\textperiodcentered\, Environmental = power failure, fire, flood, hardware damage.
+\item \textbf{Internet/wireless vulnerabilities:} the Internet is open to outside attack with widespread impact \,\textperiodcentered\, \textbf{email increases vulnerability} \,\textperiodcentered\, \textbf{SSIDs} broadcast repeatedly and can be picked up by intruders \,\textperiodcentered\, \textbf{WEP is not always effective}.
+\item \textbf{Malware:} \textbf{Virus} = rogue program that \textbf{attaches to another program/file}, runs without user permission, delivers a payload \,\textperiodcentered\, \textbf{Worm} = \textbf{copies itself across networks} without needing a host program \,\textperiodcentered\, \textbf{Trojan horse} = appears \textbf{benign} then does something unexpected; often \textbf{transports a virus}. Plus \textbf{spyware} (tracks web behaviour, reports to a third-party server, diverts customers to a preferred site) and \textbf{ransomware} (locks/encrypts data, demands payment).
+\item \textbf{People/acts:} \textbf{Hacker} = attempts unauthorized access \,\textperiodcentered\, \textbf{Cracker} = hacker with \textbf{criminal intent} \,\textperiodcentered\, \textbf{Cybervandalism} = intentional disruption/defacement/destruction \,\textperiodcentered\, \textbf{Spoofing} = masquerading as someone else or \textbf{redirecting a link to an unintended address} \,\textperiodcentered\, \textbf{Pharming} = redirect via DNS vulnerabilities \,\textperiodcentered\, \textbf{Evil twin} = rogue Wi-Fi access point.
+\item \textbf{Phishing} = \textbf{fake websites or legitimate-looking emails asking for confidential data}. $\rightarrow$ \textbf{Ch8 Q3: setting up a fake website customers are steered towards = phishing or spoofing.}
+\item \textbf{DoS/DDoS} = flood a server with \textbf{false communications} to crash the system; carried out with \textbf{botnets} (networks of compromised "zombie" machines; >\textbf{80\%} of global spam; the 2011 Waterloo/Hotmail incident).
+\item \textbf{Click fraud} = bogus clicks to run up \textbf{pay-per-click} advertising costs. \textbf{Identity theft} \,\textperiodcentered\, \textbf{computer crime} = violation of criminal law involving knowledge of technology \,\textperiodcentered\, \textbf{cyberterrorism/cyberwarfare} \,\textperiodcentered\, \textbf{internal (employee) threats} \,\textperiodcentered\, \textbf{software vulnerability} (bugs/flaws).
+\item \textbf{Business value of security:} inadequate control creates \textbf{serious legal liability}; firms must protect \textbf{their own} assets \textbf{and} those of \textbf{customers, employees and business partners} or face costly litigation; a sound framework can yield a \textbf{high ROI}.
+\item \textbf{CIA triad (Ch8 Q6): Confidentiality, Integrity, Availability} should guide security plans. \textit{(Not "interoperability", not "cooperation/accountability".)} Confidentiality $\rightarrow$ encryption, access control lists, authentication \,\textperiodcentered\, Integrity $\rightarrow$ checksums/hashing, version control, digital signatures \,\textperiodcentered\, Availability $\rightarrow$ redundancy, backups, failover.
+\item \textbf{Non-repudiation} = ability to \textbf{prove} an action occurred (digital signatures, receipts, audit logs).
+\item \textbf{Risk assessment} = determines the level of risk to the firm if controls are improper: identify assets and threats $\rightarrow$ assess \textbf{likelihood and impact} $\rightarrow$ \textbf{prioritize the most critical risks} $\rightarrow$ implement safeguards $\rightarrow$ monitor and review. $\rightarrow$ \textbf{T (Ch8 Q8): organizations may need to prioritize securing the most critical risks.}
+\item \textbf{Security policy components:} \textbf{CSO} (senior executive responsible for security) \,\textperiodcentered\, \textbf{AUP} (acceptable uses of the firm's information resources and equipment) \,\textperiodcentered\, \textbf{authorization policies} (differing levels of user access) \,\textperiodcentered\, \textbf{authorization management systems} (where and when a user may access parts of a system). \textbf{Authorization = the policy/decision; access control = the mechanism.} \textbf{Least privilege}, \textbf{RBAC/ABAC}, network segmentation, \textbf{fail-safe defaults}.
+\item \textbf{Access controls} = all policies and procedures used to prevent improper access by unauthorized \textbf{insiders and outsiders}. \textbf{Authentication} = knowing a person is who they claim: \textbf{know} (password/PIN) \,\textperiodcentered\, \textbf{have} (token/card) \,\textperiodcentered\, \textbf{are} (biometric) $\rightarrow$ \textbf{MFA}.
+\item \textbf{Firewall} = hardware/software controlling the flow of \textbf{incoming and outgoing} traffic --- prevents unauthorized communication between a network and other networks. \textbf{Packet filtering} = examines \textbf{selected fields in packet headers}. \textbf{Stateful inspection} = additionally determines whether packets are \textbf{part of an ongoing dialogue} between sender and receiver. Firewall guards the \textbf{perimeter}; antivirus guards the \textbf{host}.
+\item \textbf{IDS} = \textbf{full-time monitoring} tools placed at the \textbf{most vulnerable points} of the network to detect and deter intruders. \textbf{Antivirus/antispyware} = check for and remove malware.
+\item \textbf{Encryption} = \textbf{coding and scrambling messages} to prevent unauthorized access to or understanding of transmitted data. $\rightarrow$ \textbf{Ch8 Q4.}
+\item \textbf{Public key encryption:} \textbf{two mathematically related keys, one public one private}; data encrypted with one can be decrypted \textbf{only} with the other. Flow: sender finds the recipient's \textbf{public} key in a directory $\rightarrow$ encrypts $\rightarrow$ message travels $\rightarrow$ recipient decrypts with their \textbf{private} key. \textbf{PKI} = public key cryptography \textbf{plus a certificate authority} to verify identity.
+\item \textbf{Business continuity:} \textbf{fault-tolerant systems} = \textbf{continuous uninterrupted} service \,\textperiodcentered\, \textbf{high-availability computing} = \textbf{minimizes downtime} \,\textperiodcentered\, \textbf{recovery-oriented computing} = designed to \textbf{recover quickly} \,\textperiodcentered\, \textbf{disaster recovery} = technical restoration of IT and data \,\textperiodcentered\, \textbf{business continuity planning} = keeping critical \textbf{business functions} running \,\textperiodcentered\, \textbf{security outsourcing (MSSPs)} \,\textperiodcentered\, \textbf{auditing} to review the effectiveness of controls. \textbf{RTO} = tolerable downtime; \textbf{RPO} = tolerable data loss. Sites: \textbf{hot / warm / cold}.
+\begin{kc}
+\item \textbf{T (Ch8 Q5): have a disaster recovery plan in place BEFORE any denial-of-service attack arises.}
+\end{kc}
+\item \textbf{Controls by purpose: preventive} (firewalls, encryption, MFA, training) \,\textperiodcentered\, \textbf{detective} (IDS, antivirus alerts, log monitoring, audits) \,\textperiodcentered\, \textbf{corrective} (backups, patches, failover, incident response, retraining).
+\item \textbf{Management guidelines:} security must be a \textbf{visible, explicit priority} and area of IS investment \,\textperiodcentered\, requires \textbf{top-management support and commitment} \,\textperiodcentered\, is the responsibility of \textbf{everyone} in the organization.
+\item \textbf{F (Ch8 Q9): do NOT rigidly adhere to a security plan when new technology has emerged} --- plans must be revisited as technology changes. \textbf{T (Ch8 Q10): cloud computing may still generate security concerns.} Trends: \textbf{Zero Trust}, AI on both sides, \textbf{post-quantum crypto}, bug bounties.
+\end{kc}
+\chsec{Ch 9 \textbf{\textbar} Ethics \& Privacy}
+\fig{figs/ch09a.png}
+\fig{figs/ch09b.png}
+\fig{figs/ch09c.png}
+\begin{kc}
+\item \textbf{Ethics} = \textbf{principles of right and wrong that individuals, acting as free moral agents, use to make choices to guide their behaviours.} $\rightarrow$ \textbf{Ch9 Q3.}
+\item \textbf{Unethical behaviour in firms:} e.g. \textbf{Enron} --- IS role was \textbf{financial reporting systems used to bury decisions from public scrutiny}.
+\item \textbf{Five moral dimensions of the information age:} \textbf{Information rights and obligations \,\textperiodcentered\, Property rights and obligations \,\textperiodcentered\, Accountability and control \,\textperiodcentered\, System quality \,\textperiodcentered\, Quality of life.}
+\item \textbf{Technology trends raising ethical issues:} \textbf{data analysis advances} (vast data $\rightarrow$ \textbf{detailed profiles of individual behaviour}) and \textbf{networking/Internet advances} (easier to \textbf{copy data} between locations and access personal data \textbf{remotely}).
+\item \textbf{Ethical analysis steps:} identify and describe the \textbf{facts} $\rightarrow$ define the \textbf{conflict/dilemma} and the \textbf{higher-order values} $\rightarrow$ identify the \textbf{stakeholders} $\rightarrow$ identify the \textbf{options} you can reasonably take $\rightarrow$ identify the \textbf{consequences}.
+\item \textbf{How to make ethical decisions:} religious codes \,\textperiodcentered\, well-respected authority \,\textperiodcentered\, appeal to known principles \,\textperiodcentered\, \textbf{put yourself in the place of affected parties} \,\textperiodcentered\, \textbf{utilitarianism = rank order} outcomes by overall benefit \,\textperiodcentered\, \textbf{egalitarianism = attempt to repair imbalances} \,\textperiodcentered\, \textbf{golden rule} = reflect on what you would find unacceptable to endure. (Kant's categorical imperative, Descartes' rule of change, risk aversion, "no free lunch" also appear in the mini-textbook.)
+\begin{kc}
+\item \textbf{Ch9 Q4: repairing imbalances = egalitarianism AND a social choice theory (b and c).}
+\end{kc}
+\item \textbf{Key definitions to keep apart:}
+\begin{kc}
+\item \textbf{Due process} = ensuring procedures are \textbf{fair, transparent, and allow correction} (\textbf{self-correction} $\rightarrow$ due process, Ch9 Q2).
+\item \textbf{Responsibility} = accepting the duty to act \textbf{professionally, with care and integrity}.
+\item \textbf{Accountability} = obligation to \textbf{explain} actions and accept consequences. \textbf{T (Ch9 Q10): accountability alone is insufficient --- organizations are obliged to anticipate legal challenges to prevent harm.}
+\item \textbf{Liability} = being \textbf{aware of laws and acting within their limits or facing penalties}.
+\item \textbf{Stakeholders} = who stands to gain or lose if ethics are not handled properly (customers vs employees vs managers vs IT are distinct).
+\end{kc}
+\item \textbf{Why ethics matters to managers:} in the digital economy \textbf{trust is capital}; losing trust hits \textbf{commercial value}; effective ethical management is a \textbf{competitive advantage}; customers' faith erodes if ethics are questionable; responsible decisions earn \textbf{employee respect}; some conduct is \textbf{legally required}; consider profit \textbf{and} social good.
+\begin{kc}
+\item \textbf{TRAP (Ch9 Q1): a "background in philosophy is necessary when defining corporate culture" is NOT a reason.}
+\end{kc}
+\item \textbf{ACM Code of Ethics} --- the tech team must \textbf{keep skills up to date}, \textbf{avoid misleading users}, and \textbf{maintain privacy/confidentiality of customer files}. $\rightarrow$ \textbf{Ch9 Q8 = a) and b)}; "preventing health risks while at work" is \textbf{not} part of it. Also: contribute to society, avoid harm, be honest and fair. \textbf{CIPS} is the Canadian equivalent.
+\item \textbf{Privacy} = the claim of individuals to be \textbf{left alone, free from surveillance or interference} from other individuals, organizations, or the state.
+\item \textbf{PIPEDA} establishes principles for the \textbf{collection, use and disclosure} of personal information. \textbf{Fair Information Practices Principles (5):}
+\begin{kc}
+\item \textbf{Notice/Awareness} --- user must be \textbf{aware} collection is occurring.
+\item \textbf{Choice/Consent} --- user must \textbf{consent} to any third-party sharing.
+\item \textbf{Access/Participation} --- user must have \textbf{access to records to enable correction}.
+\item \textbf{Security} --- the organization must \textbf{protect} the data collected.
+\item \textbf{Enforcement} --- the organization must be \textbf{committed to enforcing PIPEDA} and maintaining security.
+\item \textbf{F (Ch9 Q5): letting customers view records to make corrections is Access/Participation, NOT Security.}
+\item \textbf{Ch9 Q7: failing to EDUCATE EMPLOYEES about Canada's privacy laws = ENFORCEMENT.}
+\end{kc}
+\item \textbf{Internet challenges to privacy:} ability to collect data on online activities \,\textperiodcentered\, \textbf{cookies} collect information from site visits \,\textperiodcentered\, \textbf{web bugs and spyware} installed surreptitiously \,\textperiodcentered\, \textbf{opt-in vs opt-out} models of informed consent. \textbf{Opt-in} = collect only after explicit consent (privacy by default; \textbf{PIPEDA and GDPR} standard) \,\textperiodcentered\, \textbf{Opt-out} = collect unless the user objects (common in the US).
+\item \textbf{Spam} = junk email sent to a \textbf{mass audience who expressed no interest}; \textbf{costs very little}; \textbf{laws against spamming exist in Europe} (and in Canada); serendipity desired by some; spam-filtering software.
+\begin{kc}
+\item \textbf{Ch9 Q9 (missed on quiz):} the graded key treats "\textbf{managers must know spam laws because the German/European GDPR rules enforce opt-in for those in Europe}" as \textbf{TRUE}. Note the nuance: GDPR is \textbf{EU-wide}, and it protects EU residents' data even when handled abroad --- a related challenge on the slides is that \textbf{privacy laws differ by country and data may be routed through those countries}.
+\end{kc}
+\item \textbf{Intellectual property challenges:} perfect digital copies cost almost nothing \,\textperiodcentered\, sharing over the Internet costs almost nothing \,\textperiodcentered\, file-trading sites/services are \textbf{not easily regulated} \,\textperiodcentered\, a web page may present data from many sources and use \textbf{framing}.
+\item \textbf{Accountability:} if software causes injury, \textbf{who is liable?} The \textbf{producer} has some responsibility --- but so might the \textbf{manager, the programmer, or the IT head}, depending on circumstances. Software acts as \textbf{machine controller / information provider / service provider}.
+\item \textbf{System quality:} \textbf{data quality is the most common source of business system failure}; plus \textbf{system errors}, business pressure to "\textbf{ship it}" when not quite ready; problems include \textbf{software bugs, hardware failures, poor input quality}.
+\item \textbf{Quality of life:} family/work/leisure balance \,\textperiodcentered\, \textbf{computer crime and abuse (e.g. spam)} \,\textperiodcentered\, \textbf{job losses} from technology (redesigning business processes hits \textbf{middle managers and clerical} staff) \,\textperiodcentered\, \textbf{digital divide} (address disadvantaged segments of society) \,\textperiodcentered\, \textbf{health risks (e.g. carpal tunnel syndrome)}.
+\item \textbf{T (Ch9 Q6): ethical decision making should concern employees as well as customers.} Management challenges: understanding the \textbf{moral risks of new technology} and establishing \textbf{corporate ethics policies that include IS issues}.
+\end{kc}
+\chsec{Ch 10 \textbf{\textbar} Knowledge Mgmt \& Emerging Tech}
+\fig{figs/ch10a.png}
+\fig{figs/ch10b.png}
+\fig{figs/ch10c.png}
+\begin{kc}
+\item \textbf{Data} = flow of events or transactions captured by the organization's systems. \textbf{Knowledge} = a \textbf{cognitive event in people's heads}; \textbf{know-how; situational}. Knowledge as a firm asset: \textbf{intangible}, requires \textbf{organizational resources}, can be a \textbf{source of competitive advantage}.
+\item \textbf{KM} = the set of business processes to \textbf{create, store, transfer and apply} knowledge. \textbf{KM value chain (4 stages): knowledge acquisition $\rightarrow$ storage $\rightarrow$ dissemination $\rightarrow$ application.}
+\begin{kc}
+\item \textbf{Ch10 Q6: DATA MINING is part of knowledge ACQUISITION.}
+\end{kc}
+\item \textbf{3 categories of KM systems:} enterprise-wide KM systems \,\textperiodcentered\, \textbf{knowledge work systems (KWS)} \,\textperiodcentered\, \textbf{intelligent techniques}.
+\item \textbf{Knowledge repository} = internal \textbf{and external} knowledge in a \textbf{single location}.
+\begin{kc}
+\item \textbf{Structured knowledge system} = repository for \textbf{explicit} knowledge --- formal, structured \textbf{text documents, reports, presentations}; needs to be accessible.
+\item \textbf{Semistructured knowledge system} = repository for \textbf{less-structured} documents --- \textbf{email, voicemail, chat exchanges, videos, digital images, brochures, bulletin boards}; also called a \textbf{digital asset management system}. $\rightarrow$ \textbf{Ch10 Q7 (missed): analyzing work-related EMAILS = semistructured knowledge systems.}
+\item \textbf{Knowledge network system} = online directory of \textbf{corporate experts}, in-house solutions, best practices, FAQs; documents and organizes \textbf{TACIT} knowledge; also called an \textbf{expertise location and management system}.
+\end{kc}
+\item \textbf{Taxonomy} = scheme for \textbf{classifying} information/knowledge for easy retrieval. \textbf{Tagging} = marking documents according to the taxonomy.
+\item \textbf{Distributed knowledge problem (3 steps):} \textbf{centralized knowledge integration} (solutions and lessons learned in a central Knowledgebase synced with document management) $\rightarrow$ \textbf{problem identification \& search} (employees search the Knowledgebase, or query \textbf{SMEs} if no solution exists) $\rightarrow$ \textbf{update the Knowledgebase} (SMEs' solutions added and shared org-wide).
+\item \textbf{LMS} = tools for the \textbf{management, delivery, tracking and assessment} of employee learning/training; integrates HR, accounting and sales systems to \textbf{quantify the business impact} of learning programs.
+\item \textbf{Knowledge workers:} keep the organization \textbf{current in external knowledge} (technology, science, social thought, the arts) and serve as \textbf{internal consultants} on their areas, changes and opportunities.
+\item \textbf{Expert system (ES)} = captures human expert knowledge as a set of \textbf{rules} in a rule/knowledge base. \textbf{Forward chaining} = start from \textbf{information entered by the user} and search the rule base to reach a conclusion. \textbf{Backward chaining} = start from a \textbf{hypothesis} and seek information until it is proved or disproved. \textbf{Knowledge engineer} = elicits expertise from professionals and \textbf{translates it into rules}.
+\item \textbf{Intelligent agents --- all of the above:} automate tasks (searching information for e-commerce, supply chain --- \textbf{P\&G shortening Tide replenishment cycles}) \,\textperiodcentered\, can be part of a \textbf{multiagent system} \,\textperiodcentered\, part of an \textbf{Agentic-AI} solution \,\textperiodcentered\, can be assigned \textbf{one specific task} \,\textperiodcentered\, are part of \textbf{artificial intelligence}.
+\item \textbf{Machine learning:} \textbf{supervised} = trained on \textbf{learned/labelled examples} \,\textperiodcentered\, \textbf{unsupervised} = works with \textbf{unlabelled} data, finds clusters/patterns \,\textperiodcentered\, \textbf{reinforcement} = revises from \textbf{feedback/rewards} \,\textperiodcentered\, \textbf{Bayesian reasoning} = prediction with \textbf{partial observations} and \textbf{likelihood estimations}.
+\item \textbf{T (Ch10 Q10): neural networks have multiple layers, some of which may be hidden} (input $\rightarrow$ hidden $\rightarrow$ output; \textbf{deep learning} = many hidden layers). \textbf{LLMs} use \textbf{transformer} architectures; they \textbf{predict} rather than understand $\rightarrow$ \textbf{hallucinations}, bias, data-quality dependence. Hierarchy: \textbf{AI $\rightarrow$ ML $\rightarrow$ neural networks $\rightarrow$ deep learning $\rightarrow$ generative AI/LLMs}.
+\item \textbf{Technology adoption:} \textbf{Innovators $\rightarrow$ Early Adopters (visionaries, comfortable with risk/complexity if they see advantage) $\rightarrow$ Early Majority $\rightarrow$ Late Majority $\rightarrow$ Laggards.} \textbf{The Chasm} = the dangerous gap between \textbf{early enthusiasm and mainstream acceptance}, between Early Adopters and the Early Majority, \textbf{where most new technologies fail}. \textbf{Gartner Hype Cycle:} trigger $\rightarrow$ \textbf{peak of inflated expectations} $\rightarrow$ \textbf{trough of disillusionment} $\rightarrow$ slope of enlightenment $\rightarrow$ \textbf{plateau of productivity}.
+\item \textbf{Evaluating emerging tech:} \textbf{strategic fit, risk, business value, anticipated ROI}; the key is turning a promising idea into a \textbf{trustworthy solution}; target a \textbf{niche}, develop clear \textbf{use cases}, provide \textbf{strong support}, and expect the technology to keep evolving. It is a \textbf{managerial} concern.
+\item \textbf{Quantum computing:} uses \textbf{qubits that exist in multiple states simultaneously} and can become \textbf{entangled} $\rightarrow$ \textbf{T (Ch10 Q9): supports massive parallelism}, which may enable breakthroughs. A key application under consideration is \textbf{cryptography}; \textbf{Shor's algorithm} for \textbf{factoring large numbers} is one path (threatens RSA). \textbf{Hardware scalability} is a major challenge (plus decoherence/noise and error correction). \textit{Grover's algorithm details are skippable.}
+\item \textbf{Edge computing} (from Ch2): \textbf{bandwidth savings} by processing \textbf{closer to the data}; application = \textbf{sensors for self-driving cars}.
+\item \textbf{VR} = immersive human-computer interaction option (\textbf{AR} overlays digital on real; \textbf{MR} = both interact). \textbf{Digital twins} = \textbf{virtual replicas of physical assets} enabling \textbf{simulation} and heads-up insight on \textbf{maintenance} needs.
+\item \textbf{Cryptocurrencies:} digital currencies that \textbf{may use blockchain as a shared ledger to ensure transparency}; use \textbf{cryptographic keys}. Concerns: \textbf{ransomware and dark-web use}, being \textbf{largely unregulated}, and \textbf{high energy consumption}. \textbf{Bitcoin} = digital currency where users transact via \textbf{addresses}; supply capped at \textbf{21 million}. \textit{Proof-of-Work puzzle details and the Genesis Block are skippable.}
+\begin{kc}
+\item \textbf{Ch10 Q1: "a shared ledger to ensure transparency with cryptocurrencies" = BLOCKCHAIN} (not bitcoin, e-waste, digital twin, or NFT). Each block holds transactions, a timestamp, its \textbf{own hash and the previous block's hash} $\rightarrow$ \textbf{immutable/tamper-evident}.
+\end{kc}
+\item \textbf{Smart contracts} = digital agreements that \textbf{automatically enforce their terms} --- e.g. \textbf{releasing payment when goods are delivered} $\rightarrow$ \textbf{T (Ch10 Q3)} --- removing manual verification or third-party oversight; may use a \textbf{programmable blockchain}.
+\item \textbf{Ethereum} = \textbf{self-executing code stored on a blockchain}, enables \textbf{programmable smart contracts} and supports \textbf{digital ownership}. \textbf{TRAP (Ch10 Q5): Ethereum does NOT make use of qubits.} \textit{(Ethereum's Merge moved it from PoW to Proof-of-Stake, cutting energy >99.9\%.)}
+\item \textbf{NFT} = \textbf{unique digital code stored on a blockchain} acting as a \textbf{digital certificate of ownership pointing to a specific digital asset}. Buying an NFT does \textbf{not} transfer copyright.
+\item \textbf{Sustainability --- all of these are concerns (Ch10 Q2):} \textbf{data centres for AI} impact the environment \,\textperiodcentered\, \textbf{e-waste} from obsolete equipment \,\textperiodcentered\, \textbf{management tech decisions affect carbon emissions} \,\textperiodcentered\, \textbf{requiring employees to drive to work} has environmental impact. Also carbon emissions/global warming, water use for AI training, \textbf{circular computing}, \textbf{digital equity}.
+\end{kc}
+\chsec{Exam-day reminders}
+\begin{kc}
+\item Open book, \textbf{paper only} --- no devices, no calculator; \textbf{no question requires calculation}. Graded quizzes may be brought. 2.5 hours, assigned seating in DC1350; bring a \textbf{dark pencil or pen}.
+\item Budget \textbf{\textasciitilde{}1 minute per multiple choice}; answer, flag the tricky ones, come back. \textbf{A few wrong answers are forgiven} --- the instructions state how many.
+\item At least one \textbf{short answer} question; fit your response in the space provided. Any case will be a \textbf{new} case, not one seen in class --- use \textbf{bullets}.
+\item For a case, either use \textbf{M / O / T headings} (Management, Organization, Technology) and list items under each, or list compelling items and tag each with M, O or T. Check the marks available to gauge how many points to make. \textbf{Competitive forces} and \textbf{value chain} are fair game for case questions.
+\item No questions on the specific cases inside the mini-textbooks; ignore any mini-textbook instruction to use LEARN Discussions.
+\end{kc}
+\end{document}
