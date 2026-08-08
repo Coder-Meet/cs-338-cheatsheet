@@ -1,0 +1,567 @@
+\documentclass[8pt,letterpaper,twocolumn]{extarticle}
+\usepackage[margin=0.38in,columnsep=0.28in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,enumitem,xcolor,amssymb,fancyhdr}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\linespread{0.94}
+\definecolor{acc}{HTML}{1A4E8A}
+\definecolor{ans}{HTML}{0B6B3A}
+\definecolor{lite}{HTML}{EAF0F7}
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancyhead[L]{\footnotesize\textbf{CS 330 \textbullet\ Quiz Bank (all 90 Q + answers)}}
+\fancyhead[R]{\footnotesize\thepage}
+\newcommand{\chsec}[2]{%
+  \vspace{2pt}\noindent\colorbox{acc}{\parbox{\dimexpr\columnwidth-2\fboxsep}{%
+  \color{white}\bfseries\footnotesize #1 \hfill #2}}\vspace{2pt}\par}
+\newcommand{\qq}[2]{\vspace{1.6pt}\par\noindent\textbf{\color{acc}#1.} #2\par}
+\newcommand{\ansmark}[1]{\textbf{\color{ans}#1}}
+\newcommand{\ansbox}[1]{\textbf{\color{ans}#1\,$\checkmark$}}
+\newcommand{\note}[1]{\par\noindent{\scriptsize\itshape\color{ans}$\hookrightarrow$ #1}\par}
+\newcommand{\tf}[1]{\par\noindent\hspace{1em}#1\par}
+\newlist{opts}{itemize}{1}
+\setlist[opts]{leftmargin=1.35em,labelsep=0.3em,topsep=0.4pt,itemsep=0.1pt,
+  parsep=0pt,partopsep=0pt,label={}}
+\begin{document}
+\twocolumn[\begin{@twocolumnfalse}
+\begin{center}
+{\large\bfseries CS 330 --- Complete Quiz Bank: 90 Questions with Correct Answers}\\[1pt]
+{\footnotesize Correct option is \textbf{\color{ans}bold green}. Score shown per chapter is the graded result (total \textbf{85/90}).
+\textbf{\color{ans}$\hookrightarrow$ derived} = missed on the graded quiz, so D2L never showed the key; answer deduced by elimination + slide/mini-textbook source.
+Only 5 items are derived: \textbf{Ch2 Q4, Ch6 Q1, Ch6 Q2, Ch9 Q9, Ch10 Q7}.}
+\end{center}\vspace{4pt}
+\end{@twocolumnfalse}]
+\chsec{Ch 1 \textnormal{\textbf{\textbar}} Information Systems in Global Business}{5/5}
+\qq{1}{All of the computer-based information systems used by organizations and their underlying technologies defines:}
+\begin{opts}
+\item[a)] socio-technical view of computer technology for business
+\item[b)] configurations of hardware (mainframes, PCs and peripherals)
+\item[\ansmark{c)}] \textbf{information technology}
+\item[d)] executive information systems
+\item[e)] none of the above
+\end{opts}
+\qq{2}{While information systems need to be fed data, this can be transformed into information or even knowledge with the proper information systems.}
+\tf{\ansbox{true} \quad false}
+\qq{3}{Information systems are of value to organizations for all of the following reasons EXCEPT which one?}
+\begin{opts}
+\item[a)] enable changes to business processes, towards greater profit
+\item[b)] enable changes to business processes, towards better corporate culture
+\item[c)] enable managers to make organizational decisions with more input about the current operations of the firm
+\item[d)] can be designed to focus on any one of the 4 main functional areas of the organization
+\item[\ansmark{e)}] \textbf{can transform operational managers into senior managers}
+\end{opts}
+\qq{4}{Management level systems can be used towards decision-making for the firm.}
+\tf{\ansbox{True} \quad False}
+\qq{5}{The task of order processing}
+\begin{opts}
+\item[a)] best aligns with the functional area of sales and marketing
+\item[b)] is one that would be handled by an operational information system
+\item[c)] best aligns with the functional area of manufacturing and production
+\item[\ansmark{d)}] \textbf{a) and b)}
+\item[e)] c) and b)
+\end{opts}
+\chsec{Ch 2 \textnormal{\textbf{\textbar}} Digital Infrastructure, Networks, Cloud}{9/10}
+\qq{1}{A network intended to be privately owned, for a short range is a:}
+\begin{opts}
+\item[a)] grid network
+\item[b)] virtual private network
+\item[\ansmark{c)}] \textbf{local area network}
+\item[d)] network operating system
+\item[e)] network server computer
+\end{opts}
+\qq{2}{Which of these is true?}
+\begin{opts}
+\item[a)] primary storage is not directly accessible by CPU
+\item[b)] secondary storage stores the operating system
+\item[\ansmark{c)}] \textbf{the data of primary storage is lost when there is a computer crash}
+\item[d)] secondary storage is volatile
+\item[e)] the data of secondary storage can be accessed directly
+\end{opts}
+\qq{3}{RFID tags require a reader in order to be interpreted.}
+\tf{\ansbox{true} \quad false}
+\qq{4}{Outsiders cannot be given access to a company intranet.}
+\tf{true \quad \ansbox{false}}
+\note{derived: extranets give outsiders limited access to an intranet}
+\qq{5}{Which of these is false?}
+\begin{opts}
+\item[a)] a touch screen is an input device
+\item[\ansmark{b)}] \textbf{RAM is part of secondary storage}
+\item[c)] network interface cards assist with communication
+\item[d)] the control unit of a computer includes the CPU
+\item[e)] modems are part of the communication infrastructure
+\end{opts}
+\qq{6}{The premise that computing power doubles every 18 months was proposed by:}
+\begin{opts}
+\item[a)] Metcalf
+\item[\ansmark{b)}] \textbf{Moore}
+\item[c)] Turing
+\item[d)] Tim Berner's Lee
+\item[e)] von Neumann
+\end{opts}
+\qq{7}{Legacy systems may need middleware means:}
+\begin{opts}
+\item[\ansmark{a)}] \textbf{the older systems in an organization may need to be connected to newer systems by using special software}
+\item[b)] systems that are about to be retired may have failing parts
+\item[c)] chaining together smaller desktop clients may be important to have systems last a long time
+\item[d)] to be closer to users hardware and software is needed
+\item[e)] different applications in the enterprise may need software packages
+\end{opts}
+\qq{8}{There is an industry-wide effort to develop systems that heal themselves when systems crash.}
+\tf{\ansbox{true} \quad false}
+\qq{9}{One motivation for a virtual private network is to take advantage of economies of scale, to save money.}
+\tf{\ansbox{true} \quad false}
+\qq{10}{Which is not true?}
+\begin{opts}
+\item[a)] packet switching is used to support networking
+\item[b)] packet switching requires identification numbers
+\item[c)] packet switching requires destinations to be identified
+\item[d)] packet switching assists with the process of routing
+\item[\ansmark{e)}] \textbf{packet switching is no longer in use with modern computers}
+\end{opts}
+\chsec{Ch 3 \textnormal{\textbf{\textbar}} Organizations, Strategy, IT Economics}{10/10}
+\qq{1}{Standard operating procedures are}
+\begin{opts}
+\item[a)] precise rules, procedures and practices
+\item[b)] developed by organizations to cope with virtually all expected situations
+\item[c)] rules of thumb to be followed in selected situations
+\item[d)] both a) and c)
+\item[\ansmark{e)}] \textbf{all of the above}
+\end{opts}
+\qq{2}{Organizational culture generally refers to}
+\begin{opts}
+\item[\ansmark{a)}] \textbf{the central values and norms of the organization}
+\item[b)] the organization's principal division between management and labour
+\item[c)] the ethnic backgrounds of the company's employees
+\item[d)] the sponsorship of the arts that management selects for good PR
+\item[e)] the psychological profile of top management
+\end{opts}
+\qq{3}{The behavioural definition of an organization emphasizes}
+\begin{opts}
+\item[a)] the number of departments in an organization
+\item[b)] the characteristics of employees hired by the company
+\item[c)] whether the management opts to make use of outsourcing
+\item[\ansmark{d)}] \textbf{the balance of obligations, responsibilities and privileges}
+\item[e)] how management frames salary negotiations with employees
+\end{opts}
+\qq{4}{The technical view of an organization stresses taking resources from the environment and transforming them into outputs or goods and services.}
+\tf{\ansbox{True} \quad False}
+\qq{5}{Using scorecards in order to measure value to a firm is a way to focus entirely on the costs of implementing business goals, with respect to dollars and cents.}
+\tf{True \quad \ansbox{False}}
+\qq{6}{The strategic value of information technology may be viewed in terms of its agility. This means:}
+\begin{opts}
+\item[a)] the extent to which management are involved in tech decision making
+\item[b)] the extent to which the IT department is well co-ordinated
+\item[\ansmark{c)}] \textbf{the extent to which decisions can be made on the fly, whenever needed to handle a new business concern}
+\item[d)] the educational background of the top executives
+\item[e)] the extent to which the firm focuses on customers rather than employees
+\end{opts}
+\qq{7}{One downside of the total cost of ownership model when reasoning about financial decisions is its focus on tangible benefits, excluding a modeling of intangible ones.}
+\tf{\ansbox{True} \quad False}
+\qq{8}{Failure of IT projects may be due to all of these EXCEPT which one?}
+\begin{opts}
+\item[a)] resistance from employees to change
+\item[b)] lack of care in specifying requirements
+\item[\ansmark{c)}] \textbf{designing projects to complete on time}
+\item[d)] lack of involvement with end users
+\item[e)] failure to plan for possible attacks
+\end{opts}
+\qq{9}{There are hidden costs to the use of open-source software because}
+\begin{opts}
+\item[a)] there may be no support for patching over vulnerabilities
+\item[b)] there really isn't a vendor to be held accountable
+\item[c)] the software still needs to be understood in many dimensions by the IT department in order to integrate with the firm
+\item[d)] there many be a need to handle updates to the releases
+\item[\ansmark{e)}] \textbf{all of the above}
+\end{opts}
+\qq{10}{Porter's value chain model has concerns for all of the following EXCEPT which one:}
+\begin{opts}
+\item[a)] primary activities such as marketing
+\item[b)] secondary activities such as human resources
+\item[c)] where operational costs may be lowered
+\item[\ansmark{d)}] \textbf{how to encourage customers to examine competing organizations}
+\item[e)] how to create new products
+\end{opts}
+\chsec{Ch 4 \textnormal{\textbf{\textbar}} Databases, Data Warehousing, Analytics}{10/10}
+\qq{1}{What may be ideal for coping with big data within an organization is:}
+\begin{opts}
+\item[\ansmark{a)}] \textbf{using a data lake, capable of handling large size, but not very structured}
+\item[b)] using a data lake, enabling structured organization, handling large size
+\item[c)] using a data warehouse, supporting structured accesss, handling large size
+\item[d)] using a data warehouse, not very structured, handling large size
+\item[e)] none of the above
+\end{opts}
+\qq{2}{Data quality has the following central desired properties EXCEPT for:}
+\begin{opts}
+\item[a)] accuracy
+\item[\ansmark{b)}] \textbf{slow processing}
+\item[c)] completeness
+\item[d)] consistency
+\item[e)] being up to date
+\item[f)] supporting timely decisions
+\end{opts}
+\qq{3}{SQL is a query language for relational databases.}
+\tf{\ansbox{true} \quad false}
+\qq{4}{You have a database with a table showing all sales made in your firm in January, identifying for each record the part that was sold by name, the part that was sold by ID number, the employee who sold by employee number, the customer who bought by customer number, the customer who bought by province where bought, the money that was paid for the part. For the above table, what operation would allow you to see all the parts that were purchased within the province of Manitoba?}
+\begin{opts}
+\item[a)] project
+\item[b)] join
+\item[\ansmark{c)}] \textbf{select}
+\item[d)] foreign key identification
+\item[e)] none of the above
+\end{opts}
+\qq{5}{If an employee wanted to see all the parts that they ended up making a sale on, in January, what operation(s) would they run?}
+\begin{opts}
+\item[a)] ensure that employee number was designated as one of the columns of the table
+\item[b)] ensure that employee number was one of the field names of the table
+\item[c)] produce a smaller table by using a project command, restricting the value of the employee number to be their own employee number
+\item[d)] produce a smaller table by using a select command, restricting the value of the employee number to be their own employee number
+\item[\ansmark{e)}] \textbf{all of a) b) and d)}
+\end{opts}
+\qq{6}{Finding out who in the organization has ownership of a certain table in the database would best be done by consulting:}
+\begin{opts}
+\item[a)] the data manipulation language
+\item[b)] the data definition language
+\item[\ansmark{c)}] \textbf{the data dictionary}
+\item[d)] the specification of the database primary keys
+\item[e)] the physical design of the database
+\end{opts}
+\qq{7}{OLAP is helpful to enable managers to be shown different views of the same data, displayed in a multidimensional format.}
+\tf{\ansbox{true} \quad false}
+\qq{8}{Which is true of a data audit?}
+\begin{opts}
+\item[a)] should be the decision of the IT unit managing databases of the organization
+\item[b)] should be the decision of the chief technical officer of the organization
+\item[\ansmark{c)}] \textbf{should be a joint decision of the CTO and the CEO}
+\item[d)] should only be conducted if the government mandates that one is needed
+\item[e)] should only be conducted when adding a new table to the database
+\end{opts}
+\qq{9}{Data redundancy refers to having exactly the same table in different locations within the organization and is beneficial for end users.}
+\tf{true \quad \ansbox{false}}
+\qq{10}{One advantage of relational databases is supporting a join operation in order to allow different tables to be related to each other.}
+\tf{\ansbox{true} \quad false}
+\chsec{Ch 5 \textnormal{\textbf{\textbar}} Enterprise \& Functional Systems}{10/10}
+\qq{1}{The kind of information system that would generate reports to be shown to middle managers is a:}
+\begin{opts}
+\item[a)] TPS
+\item[\ansmark{b)}] \textbf{MIS}
+\item[c)] ESS
+\item[d)] Customer Relationship Management system
+\item[e)] Financial Reporting System
+\end{opts}
+\qq{2}{Analyzing data in order to ask what-if questions is a core process of the information systems known as DSS}
+\tf{\ansbox{true} \quad false}
+\qq{3}{All of the following are true of ESS systems EXCEPT which?}
+\begin{opts}
+\item[a)] focus on long term planning
+\item[b)] enable strategic planning to gain competitive advantage
+\item[c)] need to plan for effective interfaces to display their suggestions
+\item[\ansmark{d)}] \textbf{are intended to support groupwork between different levels of management}
+\item[e)] may integrate data that is external to the organization
+\end{opts}
+\qq{4}{An information system which is in use across different organizational levels and encompasses several functional areas is known as:}
+\begin{opts}
+\item[a)] a value chain
+\item[b)] a competitive forces model
+\item[\ansmark{c)}] \textbf{an enterprise application}
+\item[d)] a supply chain management system
+\item[e)] a human resources system
+\end{opts}
+\qq{5}{Customer relationship management systems encompass:}
+\begin{opts}
+\item[a)] aiming to increase customer satisfaction
+\item[b)] aiming to have competitive advantage over customers vs. other organizations
+\item[c)] providing avenues for customers to provide information to the organization
+\item[d)] examining whether customers are abandoning the organization (churn)
+\item[\ansmark{e)}] \textbf{all of the above}
+\end{opts}
+\qq{6}{Although distinct information systems may be running in an organization, one of the key aims for management is to come up with a vision for how these systems collectively suggest best practices overall.}
+\tf{\ansbox{True} \quad False}
+\qq{7}{One of our slides and the mini-textbook shows a class known as Operations and Logistics as part of key modules of ERP. Which of the functional areas shown in other slides of this chapter does this best refer to:}
+\begin{opts}
+\item[a)] human resources
+\item[b)] accounting
+\item[c)] manufacturing
+\item[d)] production
+\item[\ansmark{e)}] \textbf{both c) and d)}
+\end{opts}
+\qq{8}{What distinguishes a TPS from MIS, DSS, ESS?}
+\begin{opts}
+\item[a)] aimed to be run at the operational level
+\item[b)] close tie to actual transactions in the organization
+\item[c)] aimed at managerial decision making
+\item[\ansmark{d)}] \textbf{both a) and b)}
+\item[e)] all of the above
+\end{opts}
+\qq{9}{An MIS is intended to be used to help managers handle unexpected tasks and to imagine other paths for the firm to follow.}
+\tf{True \quad \ansbox{False}}
+\qq{10}{The pyramid view of an organization is helpful because}
+\begin{opts}
+\item[a)] it sheds light on whether a particular level involves many or few employees
+\item[b)] it sheds light on which layer may need to make use of which other layer
+\item[\ansmark{c)}] \textbf{both a) and b)}
+\item[d)] neither a) nor b)
+\item[e)] the pyramid view is actually an unhelpful view of an organization
+\end{opts}
+\chsec{Ch 6 \textnormal{\textbf{\textbar}} Business Processes \& Change Management}{8/10}
+\qq{1}{Management will periodically take stock of the main business processes of the organization and consider making changes. All of the following are motivations for review and change of BPs EXCEPT which one?}
+\begin{opts}
+\item[a)] to improve customer satisfaction
+\item[b)] to reduce delays in service to customers
+\item[c)] to identify and correct errors
+\item[d)] to reduce possible resistance from employees
+\item[\ansmark{e)}] \textbf{all of these are motivations for changing BPs}
+\end{opts}
+\note{derived: slide goal list includes improving EMPLOYEE satisfaction}
+\qq{2}{Radical changes to business processes may be justified if an organization is planning to make a significant change in goals.}
+\tf{\ansbox{True} \quad False}
+\note{derived: radical change = paradigm shift, justified by new goals}
+\qq{3}{Business process reengineering should be done carefully for which of the following reasons:}
+\begin{opts}
+\item[a)] management and technology experts should be discussing the decision together (worth doing for business and feasible to accomplish)
+\item[b)] management need to conduct financial planning to account for the case where these efforts fail when put in place
+\item[c)] these are always slow moving changes which require reactions to this kind of implementation pace
+\item[d)] both a) and c)
+\item[\ansmark{e)}] \textbf{both a) and b)}
+\end{opts}
+\qq{4}{It is important to design effective technical implementation of business processes but it is not necessary to design alongside the management of accompanying workflows.}
+\tf{True \quad \ansbox{False}}
+\qq{5}{Which technical term is defined as adopting a shared responsibility view of the quality of implemented business processes:}
+\begin{opts}
+\item[a)] benchmarking
+\item[b)] rationalization of procedures
+\item[c)] digital transformation
+\item[\ansmark{d)}] \textbf{total quality management}
+\item[e)] executive support systems
+\end{opts}
+\qq{6}{Which of these elements of systems testing is described correctly:}
+\begin{opts}
+\item[a)] acceptance testing means that preliminary coding runs have not revealed any errors
+\item[\ansmark{b)}] \textbf{unit testing means testing each system component separately}
+\item[c)] system testing means checking that the accompanying hardware isn't faulty
+\item[d)] testing is not an aspect of the systems development process
+\item[e)] testing typically consumes only a tiny part of the overall systems development process
+\end{opts}
+\qq{7}{Once a system has been designed and launched maintenance may be required for all of the following reasons except WHICH?}
+\begin{opts}
+\item[a)] new requirements may arise which need to be handled
+\item[b)] new hardware may arrive which needs to operate well with the system
+\item[c)] new software may need to be used, replacing the legacy system
+\item[\ansmark{d)}] \textbf{customers may prefer a slower system in order to understand its output}
+\item[e)] inefficiencies in operations may need to be improved
+\end{opts}
+\qq{8}{One way to judge whether a conversion to a new system is a good idea is to run the current prototype only in specific areas of the organization, to then gauge user satisfaction.}
+\tf{\ansbox{True} \quad False}
+\qq{9}{When finalizing decisions about systems development it is important to consider both the data that is processed and the algorithms for processing the data.}
+\tf{\ansbox{True} \quad False}
+\qq{10}{A successful information systems plan should consider which of the following aspects:}
+\begin{opts}
+\item[a)] whether the systems support current business plans
+\item[b)] whether the systems are flexible to adopt to new directions for the firm
+\item[c)] whether the systems are financially feasible
+\item[d)] a) and c)
+\item[\ansmark{e)}] \textbf{all of the above}
+\end{opts}
+\chsec{Ch 7 \textnormal{\textbf{\textbar}} E-Business, Platforms, Ecosystems}{5/5}
+\qq{1}{The major league baseball example in the slides illustrates that}
+\begin{opts}
+\item[a)] business process reengineering can involve moving to an online setting
+\item[b)] spending more on outside software may still lead to increase overall profit
+\item[c)] expertise in good tech decisions should blend with good managerial decisions
+\item[d)] all of the above except for b)
+\item[\ansmark{e)}] \textbf{all of the above}
+\end{opts}
+\qq{2}{Electronic commerce that links to suppliers is an example of}
+\begin{opts}
+\item[a)] B2C
+\item[b)] C2C
+\item[\ansmark{c)}] \textbf{B2B}
+\item[d)] social shopping
+\item[e)] web personalization
+\end{opts}
+\qq{3}{Data about customers with similar interests being used to lead to suggested purchases for current customers describes:}
+\begin{opts}
+\item[a)] interactive marketing
+\item[b)] electronic data interchange
+\item[c)] making use of an extranet
+\item[\ansmark{d)}] \textbf{collaborative filtering}
+\item[e)] exchange of digital goods
+\end{opts}
+\qq{4}{When multiple stakeholders create value together on a platform this constitutes and ecosystem. True of false?}
+\tf{\ansbox{true} \quad false}
+\qq{5}{The slide showing the sale of sweaters having better gains for the organization when retailers are removed is demonstrating disintermediation.}
+\tf{\ansbox{true} \quad false}
+\chsec{Ch 8 \textnormal{\textbf{\textbar}} Information Systems Security}{10/10}
+\qq{1}{Software that prevents unauthorized communication between a network and other trusted networks is called}
+\begin{opts}
+\item[a)] packet filtering
+\item[b)] antivirus software
+\item[\ansmark{c)}] \textbf{a firewall}
+\item[d)] a trojan horse
+\item[e)] acceptable use policy
+\end{opts}
+\qq{2}{Sniffing is a kind of security breach that would take place at}
+\begin{opts}
+\item[a)] the client side
+\item[b)] the server side
+\item[\ansmark{c)}] \textbf{communication between the client and server}
+\item[d)] networking computing infrastructure
+\item[e)] corporate databases
+\end{opts}
+\qq{3}{Setting up a fake website that customers may be steered towards is}
+\begin{opts}
+\item[a)] encryption
+\item[\ansmark{b)}] \textbf{phishing or spoofing}
+\item[c)] intrusion detection software
+\item[d)] wireless security management
+\item[e)] fault-tolerant computing
+\end{opts}
+\qq{4}{Coding and scrambling messages to prevent unauthorized access is a fundamental step in}
+\begin{opts}
+\item[a)] intrusion detection software
+\item[b)] anti-virus software
+\item[\ansmark{c)}] \textbf{encryption}
+\item[d)] high-availability computing
+\item[e)] risk assessment audits
+\end{opts}
+\qq{5}{It is important to have a disaster recovery plan in place before any denial of service attack arises.}
+\tf{\ansbox{true} \quad false}
+\qq{6}{Security efforts in organizations are often organized by CIA means:}
+\begin{opts}
+\item[a)] it is important to ensure that groups looking for spies are connected to you
+\item[b)] security protection from the CIA is needed if your data goes through the US
+\item[\ansmark{c)}] \textbf{confidentiality, integrity and availability should guide security plans}
+\item[d)] confidentiality, interoperability and availability should guide security plans
+\item[e)] cooperation, integrity and accountability should guide security plans
+\end{opts}
+\qq{7}{Human, technical and environmental threats to security are all possible:}
+\tf{\ansbox{true} \quad false}
+\qq{8}{Organizations may need to prioritize securing the most critical risks:}
+\tf{\ansbox{true} \quad false}
+\qq{9}{It is important to adhere to a security plan designed by management even if new technology has emerged and is on the scene:}
+\tf{true \quad \ansbox{false}}
+\qq{10}{Cloud computing as a new technology may still generate security concerns:}
+\tf{\ansbox{true} \quad false}
+\chsec{Ch 9 \textnormal{\textbf{\textbar}} Ethics, Privacy, Social Issues}{9/10}
+\qq{1}{Ethics matters to managers for all of the reasons below EXCEPT which one?}
+\begin{opts}
+\item[a)] they may be legally required to act ethically in certain cases
+\item[b)] good ethical management may be a competitive advantage
+\item[c)] customers may have their faith in the company eroded if ethics questionable
+\item[\ansmark{d)}] \textbf{background in philosophy is necessary when defining corporate culture}
+\item[e)] responsible decision making assists in being respected by employees
+\end{opts}
+\qq{2}{Ensuring that procedures allow for self-correction}
+\begin{opts}
+\item[\ansmark{a)}] \textbf{is part of the definition for due process}
+\item[b)] is part of the defintion for stakeholders
+\item[c)] is part of the definition for utlitarianism
+\item[d)] is part of the definition for the golden rule
+\item[e)] none of the above
+\end{opts}
+\qq{3}{The principles of right and wrong that individuals make to guide their behaviours is}
+\begin{opts}
+\item[a)] fair information practices principles
+\item[b)] a good definition for the digital divide
+\item[c)] the aim of the surf control design system
+\item[\ansmark{d)}] \textbf{a good definition for ethics}
+\item[e)] a good definition for PIPEDA
+\end{opts}
+\qq{4}{If you want to repair imbalances when guiding the ethical decisions of your business this is an example of}
+\begin{opts}
+\item[a)] utilitarianism
+\item[b)] egalitarianism
+\item[c)] a social choice theory
+\item[d)] a) and c)
+\item[\ansmark{e)}] \textbf{b) and c)}
+\end{opts}
+\qq{5}{Allowing customers to view their records in order to make corrections is part of the Fair Information Practices Security step.}
+\tf{true \quad \ansbox{false}}
+\qq{6}{Ethical decision making by managers should concern employees as well as customers}
+\tf{\ansbox{true} \quad false}
+\qq{7}{Failing to educate employees about Canada's privacy laws would fall under which requirement?}
+\begin{opts}
+\item[a)] notice/awareness
+\item[b)] choice/consent
+\item[c)] access/participation
+\item[d)] security
+\item[\ansmark{e)}] \textbf{enforcement}
+\end{opts}
+\qq{8}{It is important for managers to be aware of the ACM code of ethics because employees handling tech for the firm need to follow:}
+\begin{opts}
+\item[a)] keeping their skills up to date
+\item[b)] maintaining privacy of customer files
+\item[c)] preventing health risks while at work
+\item[\ansmark{d)}] \textbf{a) and b)}
+\item[e)] none of the above
+\end{opts}
+\qq{9}{It is important for managers to be aware of laws about spamming because the German GDPR rules enforce opt-in only for those in Europe:}
+\tf{\ansbox{true} \quad false}
+\note{derived: GDPR = European opt-in regime (slide: laws against spam in Europe)}
+\qq{10}{According to our mini-textbook, accountability alone is insufficient as organizations are obliged to anticipate legal challenges to prevent harm.}
+\tf{\ansbox{true} \quad false}
+\chsec{Ch 10 \textnormal{\textbf{\textbar}} Knowledge Management \& Emerging Tech}{9/10}
+\qq{1}{A shared ledger to ensure transparency with cryptocurrencies is a definition for}
+\begin{opts}
+\item[a)] bitcoin
+\item[b)] e-waste
+\item[c)] digital twin
+\item[d)] non-fungible token
+\item[\ansmark{e)}] \textbf{blockchain}
+\end{opts}
+\qq{2}{Sustainability is a concern that arises for business for all of the reasons below EXCEPT which one:}
+\begin{opts}
+\item[a)] increased use of data centres for AI impacts the environment
+\item[b)] e-waste generated by obsolete equipment generates a burden
+\item[c)] management decisions about which tech to use may impact carbon emissions
+\item[d)] requiring employees to drive to conduct their their work has environmental impact
+\item[\ansmark{e)}] \textbf{all of the above are sustainability concerns}
+\end{opts}
+\qq{3}{A digital agreement for releasing payment when goods are delivered can be achieved with a smart contract.}
+\tf{false \quad \ansbox{true}}
+\qq{4}{Machine learning that is trained on learned examples is a definition for:}
+\begin{opts}
+\item[a)] big data
+\item[b)] large language model
+\item[\ansmark{c)}] \textbf{supervised learning}
+\item[d)] unsupervised learning
+\item[e)] likelihood estimation
+\end{opts}
+\qq{5}{Which of the following is NOT true about ethereum}
+\begin{opts}
+\item[a)] it is self-executing code
+\item[b)] is is stored in blockchain
+\item[c)] it supports digital ownership
+\item[\ansmark{d)}] \textbf{it makes use of qubits}
+\item[e)] it may be part of smart contracts
+\end{opts}
+\qq{6}{Data mining is a part of which kind of Knowledge Management System}
+\begin{opts}
+\item[a)] knowledge dissemination
+\item[b)] training knowledge workers
+\item[\ansmark{c)}] \textbf{knowledge acquisition}
+\item[d)] all of the above
+\item[e)] none of the above
+\end{opts}
+\qq{7}{Analyzing work-related emails is a part of}
+\begin{opts}
+\item[\ansmark{a)}] \textbf{semistructured knowledge systems}
+\item[b)] structured knowledge system
+\item[c)] expert system design
+\item[d)] external knowedge bases
+\item[e)] reinforcement learning design
+\end{opts}
+\note{derived: e-mail/voicemail/chat = semistructured repository}
+\qq{8}{Which is true of intelligent agents}
+\begin{opts}
+\item[a)] can be part of a multiagent system design
+\item[b)] can be part of an Agentic-AI solution
+\item[c)] can be assigned one specific task to handle
+\item[d)] are part of artificial intelligence
+\item[\ansmark{e)}] \textbf{all of the above}
+\end{opts}
+\qq{9}{Quantum computing supports massive parallelism}
+\tf{\ansbox{true} \quad false}
+\qq{10}{Neural networks have multiple layers, some of which may be hidden}
+\tf{\ansbox{true} \quad false}
+\end{document}
